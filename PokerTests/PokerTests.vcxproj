@@ -63,7 +63,7 @@
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <WarningLevel>Level3</WarningLevel>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)PokerLogic</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Cristian\source\repos\PokerGame\packages\gmock.1.11.0\lib\native\include;$(SolutionDir)PokerLogic</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <GenerateDebugInformation>true</GenerateDebugInformation>
