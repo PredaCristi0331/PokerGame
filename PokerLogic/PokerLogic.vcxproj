@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -170,6 +170,7 @@
     <ClInclude Include="Evaluation\HandResult.h" />
     <ClInclude Include="Evaluation\PotResult.h" />
     <ClInclude Include="Evaluation\ShowdownPlayerResult.h" />
+    <ClInclude Include="Evaluation\ShowdownResolver.h" />
     <ClInclude Include="Evaluation\ShowdownResult.h" />
     <ClInclude Include="Factories\BotStrategyFactory.h" />
     <ClInclude Include="Game\Game.h" />
@@ -186,6 +187,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Evaluation\HandEvaluator.cpp" />
+    <ClCompile Include="Evaluation\ShowdownResolver.cpp" />
     <ClCompile Include="Factories\BotStrategyFactory.cpp" />
     <ClCompile Include="Game\Game.cpp" />
     <ClCompile Include="Models\Card.cpp" />

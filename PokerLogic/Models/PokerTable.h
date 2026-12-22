@@ -67,14 +67,6 @@ private:
 		const std::vector<int>& contributionLevels,
 		int& totalRefunded);
 	void validatePots(const std::vector<Pot>& pots) const;
-	std::vector<ShowdownPlayerResult> evaluateShowdownPlayers(
-		const std::vector<Pot>& pots
-	) const;
-
-	std::vector<int> determineWinners(
-		const Pot& pot,
-		const std::vector<ShowdownPlayerResult>& evaluatedPlayers
-	) const;
 	void distributeRemainder(
 		const std::vector<int>& winners,
 		int remainder,

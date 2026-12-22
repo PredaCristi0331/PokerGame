@@ -153,6 +153,9 @@
     <ClInclude Include="Strategies\BotDecisionContext.h">
       <Filter>Header Files\Strategies</Filter>
     </ClInclude>
+    <ClInclude Include="Evaluation\ShowdownResolver.h">
+      <Filter>Header Files\Evaluation</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Strategies\EasyStrategy.cpp">
@@ -183,6 +186,9 @@
       <Filter>Source Files\Game</Filter>
     </ClCompile>
     <ClCompile Include="Evaluation\HandEvaluator.cpp">
+      <Filter>Source Files\Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="Evaluation\ShowdownResolver.cpp">
       <Filter>Source Files\Evaluation</Filter>
     </ClCompile>
   </ItemGroup>
