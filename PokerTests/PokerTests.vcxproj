@@ -119,6 +119,7 @@
     <ClCompile Include="EasyStrategyTests.cpp" />
     <ClCompile Include="GameListenerTests.cpp" />
     <ClCompile Include="HandEvaluatorTests.cpp" />
+    <ClCompile Include="MediumHardStrategyTests.cpp" />
     <ClCompile Include="PokerTableTests.cpp" />
     <ClCompile Include="test.cpp" />
   </ItemGroup>
