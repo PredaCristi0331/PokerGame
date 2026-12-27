@@ -156,6 +156,12 @@
     <ClInclude Include="Evaluation\ShowdownResolver.h">
       <Filter>Header Files\Evaluation</Filter>
     </ClInclude>
+    <ClInclude Include="Strategies\MediumStrategy.h">
+      <Filter>Header Files\Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\HardStrategy.h">
+      <Filter>Header Files\Strategies</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Strategies\EasyStrategy.cpp">
@@ -190,6 +196,12 @@
     </ClCompile>
     <ClCompile Include="Evaluation\ShowdownResolver.cpp">
       <Filter>Source Files\Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\MediumStrategy.cpp">
+      <Filter>Source Files\Strategies</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\HardStrategy.cpp">
+      <Filter>Source Files\Strategies</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

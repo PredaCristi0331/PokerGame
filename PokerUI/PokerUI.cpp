@@ -7,44 +7,64 @@
 
 #include <utility>
 
-PokerUI::PokerUI(QWidget* parent)
-    : QMainWindow(parent)
+namespace
 {
-    ui.setupUi(this);
+	BotDifficulty toBotDifficulty(int difficulty)
+	{
+		switch (difficulty)
+		{
+		case 1:
+			return BotDifficulty::Medium;
+		case 2:
+			return BotDifficulty::Hard;
+		case 0:
+		default:
+			return BotDifficulty::Easy;
+		}
+	}
+}
 
-    resize(1100, 680);
+PokerUI::PokerUI(QWidget* parent)
+	: QMainWindow(parent)
+{
+	ui.setupUi(this);
 
-    showMainMenu();
+	resize(1100, 680);
+
+	showMainMenu();
 }
 
 PokerUI::~PokerUI()
-{}
+{
+}
 
 void PokerUI::showMainMenu()
 {
-    auto* menu = new MainMenuWidget(this);
+	auto* menu = new MainMenuWidget(this);
 
-    setCentralWidget(menu);
+	setCentralWidget(menu);
 
-    connect(menu, &MainMenuWidget::startGameRequested,
-        this,
-        [this](const QString& name, int avatar, int difficulty)
-        {
-            auto game = IGame::createGame(
-                name.toStdString(),
-                static_cast<BotDifficulty>(difficulty)
-            );  
+	connect(menu, &MainMenuWidget::startGameRequested,
+		this,
+		[this](const QString& name, int avatar, int difficulty)
+		{
+			const BotDifficulty botDifficulty = toBotDifficulty(difficulty);
 
-            auto* table = new PokerTableWidget(
-                std::move(game),
-                avatar,
-                static_cast<BotDifficulty>(difficulty),
-                this
-            );
+			auto game = IGame::createGame(
+				name.toStdString(),
+				botDifficulty
+			);
 
-            setCentralWidget(table);
+			auto* table = new PokerTableWidget(
+				std::move(game),
+				avatar,
+				botDifficulty,
+				this
+			);
 
-            connect(table, &PokerTableWidget::homeRequested,
-                this, &PokerUI::showMainMenu);
-        });
+			setCentralWidget(table);
+
+			connect(table, &PokerTableWidget::homeRequested,
+				this, &PokerUI::showMainMenu);
+		});
 }

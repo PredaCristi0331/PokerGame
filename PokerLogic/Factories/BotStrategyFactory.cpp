@@ -1,20 +1,24 @@
 #include "BotStrategyFactory.h"
 
 #include "../Strategies/EasyStrategy.h"
+#include "../Strategies/MediumStrategy.h"
+#include "../Strategies/HardStrategy.h"
 
 std::unique_ptr<IBotStrategy> BotStrategyFactory::createStrategy(
-    BotDifficulty difficulty
+	BotDifficulty difficulty
 )
 {
-    switch (difficulty)
-    {
-    case BotDifficulty::Easy:
-        return std::make_unique<EasyStrategy>();
+	switch (difficulty)
+	{
+	case BotDifficulty::Easy:
+		return std::make_unique<EasyStrategy>();
 
-    case BotDifficulty::Medium:
-    case BotDifficulty::Hard:
-        return nullptr;
-    }
+	case BotDifficulty::Medium:
+		return std::make_unique<MediumStrategy>();
 
-    return nullptr;
+	case BotDifficulty::Hard:
+		return std::make_unique<HardStrategy>();
+	}
+
+	return std::make_unique<EasyStrategy>();
 }
