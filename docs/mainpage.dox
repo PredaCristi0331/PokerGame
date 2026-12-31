@@ -1,0 +1,32 @@
+/**
+ * @mainpage Poker — documentația API-ului public
+ *
+ * @section overview Prezentare
+ *
+ * Aplicația este un joc Poker. Interfața grafică folosește
+ * @ref IGame pentru a porni o mână, a trimite acțiunile jucătorului
+ * și a interoga starea partidei. Modificările sunt comunicate prin
+ * @ref IGameListener.
+ *
+ * @section usage Flux de utilizare
+ *
+ * - Creați jocul prin @ref IGame::createGame().
+ * - Înregistrați un obiect care implementează @ref IGameListener.
+ * - Porniți mâna prin @ref IGame::startHand().
+ * - Trimiteți acțiunile prin @ref IGame::performAction().
+ * - Actualizați interfața la notificările listener-ului.
+ * - Eliminați listener-ul când nu mai trebuie să primească evenimente.
+ *
+ * @section data Date expuse de API
+ *
+ * @ref IGame oferă informații despre jucători prin @ref PlayerInfo,
+ * despre cărțile comune și despre etapa curentă. După showdown,
+ * rezultatul este disponibil prin @ref ShowdownResult.
+ *
+ * @section strategy Strategia botului
+ *
+ * Dacă interfața strategiei face parte din API-ul public, botul primește
+ * un @ref BotDecisionContext și alege o acțiune prin @ref IBotStrategy.
+ * Strategia concretă și detaliile implementării interne nu sunt descrise
+ * aici decât dacă sunt expuse oficial prin API.
+ */

@@ -1,0 +1,65 @@
+\hypertarget{structfts5__api}{}\section{fts5\+\_\+api Struct Reference}
+\label{structfts5__api}\index{fts5\+\_\+api@{fts5\+\_\+api}}
+
+
+{\ttfamily \#include $<$sqlite3.\+h$>$}
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{structfts5__api_a3c338289abb33e1805da870172956a7c}{i\+Version}}
+\item 
+int($\ast$ \mbox{\hyperlink{structfts5__api_a006ab666534ca59163ca66b3fb3c29b9}{x\+Create\+Tokenizer}} )(\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer}{fts5\+\_\+tokenizer}} $\ast$p\+Tokenizer, void($\ast$x\+Destroy)(void $\ast$))
+\item 
+int($\ast$ \mbox{\hyperlink{structfts5__api_a7b7a0bdef55f410d0165d62c82252fbd}{x\+Find\+Tokenizer}} )(\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$$\ast$pp\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer}{fts5\+\_\+tokenizer}} $\ast$p\+Tokenizer)
+\item 
+int($\ast$ \mbox{\hyperlink{structfts5__api_a0e341a658c89e3d656897691b41d50f7}{x\+Create\+Function}} )(\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{sqlite3_8h_a8a1df7b5a066b194f490be5936e85c17}{fts5\+\_\+extension\+\_\+function}} x\+Function, void($\ast$x\+Destroy)(void $\ast$))
+\item 
+int($\ast$ \mbox{\hyperlink{structfts5__api_aa2b17f67537402798793b4436a1583f1}{x\+Create\+Tokenizer\+\_\+v2}} )(\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer__v2}{fts5\+\_\+tokenizer\+\_\+v2}} $\ast$p\+Tokenizer, void($\ast$x\+Destroy)(void $\ast$))
+\item 
+int($\ast$ \mbox{\hyperlink{structfts5__api_aba18512100de6714e4193bd94afee9ea}{x\+Find\+Tokenizer\+\_\+v2}} )(\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$$\ast$pp\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer__v2}{fts5\+\_\+tokenizer\+\_\+v2}} $\ast$$\ast$pp\+Tokenizer)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{structfts5__api_a3c338289abb33e1805da870172956a7c}\label{structfts5__api_a3c338289abb33e1805da870172956a7c}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!i\+Version@{i\+Version}}
+\index{i\+Version@{i\+Version}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{i\+Version}{iVersion}}
+{\footnotesize\ttfamily int fts5\+\_\+api\+::i\+Version}
+
+\mbox{\Hypertarget{structfts5__api_a0e341a658c89e3d656897691b41d50f7}\label{structfts5__api_a0e341a658c89e3d656897691b41d50f7}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!x\+Create\+Function@{x\+Create\+Function}}
+\index{x\+Create\+Function@{x\+Create\+Function}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{x\+Create\+Function}{xCreateFunction}}
+{\footnotesize\ttfamily int($\ast$ fts5\+\_\+api\+::x\+Create\+Function) (\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{sqlite3_8h_a8a1df7b5a066b194f490be5936e85c17}{fts5\+\_\+extension\+\_\+function}} x\+Function, void($\ast$x\+Destroy)(void $\ast$))}
+
+\mbox{\Hypertarget{structfts5__api_a006ab666534ca59163ca66b3fb3c29b9}\label{structfts5__api_a006ab666534ca59163ca66b3fb3c29b9}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!x\+Create\+Tokenizer@{x\+Create\+Tokenizer}}
+\index{x\+Create\+Tokenizer@{x\+Create\+Tokenizer}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{x\+Create\+Tokenizer}{xCreateTokenizer}}
+{\footnotesize\ttfamily int($\ast$ fts5\+\_\+api\+::x\+Create\+Tokenizer) (\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer}{fts5\+\_\+tokenizer}} $\ast$p\+Tokenizer, void($\ast$x\+Destroy)(void $\ast$))}
+
+\mbox{\Hypertarget{structfts5__api_aa2b17f67537402798793b4436a1583f1}\label{structfts5__api_aa2b17f67537402798793b4436a1583f1}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!x\+Create\+Tokenizer\+\_\+v2@{x\+Create\+Tokenizer\+\_\+v2}}
+\index{x\+Create\+Tokenizer\+\_\+v2@{x\+Create\+Tokenizer\+\_\+v2}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{x\+Create\+Tokenizer\+\_\+v2}{xCreateTokenizer\_v2}}
+{\footnotesize\ttfamily int($\ast$ fts5\+\_\+api\+::x\+Create\+Tokenizer\+\_\+v2) (\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$p\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer__v2}{fts5\+\_\+tokenizer\+\_\+v2}} $\ast$p\+Tokenizer, void($\ast$x\+Destroy)(void $\ast$))}
+
+\mbox{\Hypertarget{structfts5__api_a7b7a0bdef55f410d0165d62c82252fbd}\label{structfts5__api_a7b7a0bdef55f410d0165d62c82252fbd}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!x\+Find\+Tokenizer@{x\+Find\+Tokenizer}}
+\index{x\+Find\+Tokenizer@{x\+Find\+Tokenizer}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{x\+Find\+Tokenizer}{xFindTokenizer}}
+{\footnotesize\ttfamily int($\ast$ fts5\+\_\+api\+::x\+Find\+Tokenizer) (\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$$\ast$pp\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer}{fts5\+\_\+tokenizer}} $\ast$p\+Tokenizer)}
+
+\mbox{\Hypertarget{structfts5__api_aba18512100de6714e4193bd94afee9ea}\label{structfts5__api_aba18512100de6714e4193bd94afee9ea}} 
+\index{fts5\+\_\+api@{fts5\+\_\+api}!x\+Find\+Tokenizer\+\_\+v2@{x\+Find\+Tokenizer\+\_\+v2}}
+\index{x\+Find\+Tokenizer\+\_\+v2@{x\+Find\+Tokenizer\+\_\+v2}!fts5\+\_\+api@{fts5\+\_\+api}}
+\subsubsection{\texorpdfstring{x\+Find\+Tokenizer\+\_\+v2}{xFindTokenizer\_v2}}
+{\footnotesize\ttfamily int($\ast$ fts5\+\_\+api\+::x\+Find\+Tokenizer\+\_\+v2) (\mbox{\hyperlink{structfts5__api}{fts5\+\_\+api}} $\ast$p\+Api, const char $\ast$z\+Name, void $\ast$$\ast$pp\+User\+Data, \mbox{\hyperlink{structfts5__tokenizer__v2}{fts5\+\_\+tokenizer\+\_\+v2}} $\ast$$\ast$pp\+Tokenizer)}
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\mbox{\hyperlink{sqlite3_8h}{sqlite3.\+h}}\end{DoxyCompactItemize}

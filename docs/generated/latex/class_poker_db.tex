@@ -1,0 +1,109 @@
+\hypertarget{class_poker_db}{}\section{Poker\+Db Class Reference}
+\label{class_poker_db}\index{Poker\+Db@{Poker\+Db}}
+
+
+{\ttfamily \#include $<$poker\+Db.\+h$>$}
+
+Inheritance diagram for Poker\+Db\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_poker_db}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_poker_db_a6a3de67cd2af2e8798c8711bafcc5c1f}{$\sim$\+Poker\+Db}} () override
+\item 
+bool \mbox{\hyperlink{class_poker_db_aadb2a36959462b26ac7b8840b6817772}{create\+Player}} (const std\+::string \&username, const std\+::string \&avatar\+Path) override
+\item 
+std\+::vector$<$ \mbox{\hyperlink{struct_player_profile}{Player\+Profile}} $>$ \mbox{\hyperlink{class_poker_db_a0531f792794c268b89dcff8f3d5dad72}{get\+All\+Players}} () override
+\item 
+bool \mbox{\hyperlink{class_poker_db_aebc6d878807d843f9eb1b160d9f277bc}{update\+Chips}} (int player\+Id, int new\+Balance) override
+\item 
+bool \mbox{\hyperlink{class_poker_db_a0531bf1383993762283b7221909d227f}{claim\+Daily\+Bonus}} (int player\+Id, int bonus\+Amount=500) override
+\item 
+bool \mbox{\hyperlink{class_poker_db_a527035e7df6f0dfd4c0e3a73b79df926}{delete\+Player}} (int player\+Id) override
+\end{DoxyCompactItemize}
+\subsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_poker_db_abeac57623fd5cb416e6016c66962b6fa}{I\+Poker\+Db}}
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_poker_db_a6a3de67cd2af2e8798c8711bafcc5c1f}\label{class_poker_db_a6a3de67cd2af2e8798c8711bafcc5c1f}} 
+\index{Poker\+Db@{Poker\+Db}!````~Poker\+Db@{$\sim$\+Poker\+Db}}
+\index{````~Poker\+Db@{$\sim$\+Poker\+Db}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{$\sim$\+Poker\+Db()}{~PokerDb()}}
+{\footnotesize\ttfamily Poker\+Db\+::$\sim$\+Poker\+Db (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_poker_db_a0531bf1383993762283b7221909d227f}\label{class_poker_db_a0531bf1383993762283b7221909d227f}} 
+\index{Poker\+Db@{Poker\+Db}!claim\+Daily\+Bonus@{claim\+Daily\+Bonus}}
+\index{claim\+Daily\+Bonus@{claim\+Daily\+Bonus}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{claim\+Daily\+Bonus()}{claimDailyBonus()}}
+{\footnotesize\ttfamily bool Poker\+Db\+::claim\+Daily\+Bonus (\begin{DoxyParamCaption}\item[{int}]{player\+Id,  }\item[{int}]{bonus\+Amount = {\ttfamily 500} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{class_i_poker_db_a40f63b0e01de23f1af548b830de248d1}{I\+Poker\+Db}}.
+
+\mbox{\Hypertarget{class_poker_db_aadb2a36959462b26ac7b8840b6817772}\label{class_poker_db_aadb2a36959462b26ac7b8840b6817772}} 
+\index{Poker\+Db@{Poker\+Db}!create\+Player@{create\+Player}}
+\index{create\+Player@{create\+Player}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{create\+Player()}{createPlayer()}}
+{\footnotesize\ttfamily bool Poker\+Db\+::create\+Player (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{username,  }\item[{const std\+::string \&}]{avatar\+Path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{class_i_poker_db_ad298a285f108ea99421071b62f30bf53}{I\+Poker\+Db}}.
+
+\mbox{\Hypertarget{class_poker_db_a527035e7df6f0dfd4c0e3a73b79df926}\label{class_poker_db_a527035e7df6f0dfd4c0e3a73b79df926}} 
+\index{Poker\+Db@{Poker\+Db}!delete\+Player@{delete\+Player}}
+\index{delete\+Player@{delete\+Player}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{delete\+Player()}{deletePlayer()}}
+{\footnotesize\ttfamily bool Poker\+Db\+::delete\+Player (\begin{DoxyParamCaption}\item[{int}]{player\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{class_i_poker_db_a73522d4b9d137da64056d3f4dace3801}{I\+Poker\+Db}}.
+
+\mbox{\Hypertarget{class_poker_db_a0531f792794c268b89dcff8f3d5dad72}\label{class_poker_db_a0531f792794c268b89dcff8f3d5dad72}} 
+\index{Poker\+Db@{Poker\+Db}!get\+All\+Players@{get\+All\+Players}}
+\index{get\+All\+Players@{get\+All\+Players}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{get\+All\+Players()}{getAllPlayers()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{struct_player_profile}{Player\+Profile}}$>$ Poker\+Db\+::get\+All\+Players (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{class_i_poker_db_a4f3b9d5fd497dc8e0950f807d139acc5}{I\+Poker\+Db}}.
+
+\mbox{\Hypertarget{class_poker_db_aebc6d878807d843f9eb1b160d9f277bc}\label{class_poker_db_aebc6d878807d843f9eb1b160d9f277bc}} 
+\index{Poker\+Db@{Poker\+Db}!update\+Chips@{update\+Chips}}
+\index{update\+Chips@{update\+Chips}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{update\+Chips()}{updateChips()}}
+{\footnotesize\ttfamily bool Poker\+Db\+::update\+Chips (\begin{DoxyParamCaption}\item[{int}]{player\+Id,  }\item[{int}]{new\+Balance }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{class_i_poker_db_a680d9b1a0c331b36f1605951fa76e4f5}{I\+Poker\+Db}}.
+
+
+
+\subsection{Friends And Related Function Documentation}
+\mbox{\Hypertarget{class_poker_db_abeac57623fd5cb416e6016c66962b6fa}\label{class_poker_db_abeac57623fd5cb416e6016c66962b6fa}} 
+\index{Poker\+Db@{Poker\+Db}!I\+Poker\+Db@{I\+Poker\+Db}}
+\index{I\+Poker\+Db@{I\+Poker\+Db}!Poker\+Db@{Poker\+Db}}
+\subsubsection{\texorpdfstring{I\+Poker\+Db}{IPokerDb}}
+{\footnotesize\ttfamily friend class \mbox{\hyperlink{class_i_poker_db}{I\+Poker\+Db}}\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\mbox{\hyperlink{poker_db_8h}{poker\+Db.\+h}}\end{DoxyCompactItemize}

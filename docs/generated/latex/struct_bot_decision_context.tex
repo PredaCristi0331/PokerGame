@@ -1,0 +1,159 @@
+\hypertarget{struct_bot_decision_context}{}\section{Bot\+Decision\+Context Struct Reference}
+\label{struct_bot_decision_context}\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+
+
+Datele transmise strategiei pentru alegerea unei acțiuni de bot.  
+
+
+
+
+{\ttfamily \#include $<$Bot\+Decision\+Context.\+h$>$}
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::array$<$ \mbox{\hyperlink{class_card}{Card}}, 2 $>$ \mbox{\hyperlink{struct_bot_decision_context_a2c3c06410cfb1ecbd42a79c882d4952b}{private\+Cards}}
+\begin{DoxyCompactList}\small\item\em Cărțile private ale botului. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \mbox{\hyperlink{struct_bot_decision_context_a02e7d6b70b76c45e86241efe439f82f5}{community\+Cards}}
+\begin{DoxyCompactList}\small\item\em Cărțile comune deja distribuite. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} \mbox{\hyperlink{struct_bot_decision_context_ae029634df64532ab545dfb67770fa715}{stage}}
+\begin{DoxyCompactList}\small\item\em Etapa curentă a mâinii. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a52970f13cadd75024524591112a144f2}{call\+Amount}}
+\begin{DoxyCompactList}\small\item\em Suma necesară pentru a egala pariul. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a1151633975415077915b10cd1e0e327c}{minimum\+Raise\+Amount}}
+\begin{DoxyCompactList}\small\item\em Raise-\/ul minim permis. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a6dffd3b3ad8000070e0f3fff1bc0ddc0}{player\+Chips}}
+\begin{DoxyCompactList}\small\item\em Fisele botului. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a77c70deccc990ff2b01e4b1748908de4}{pot\+Size}}
+\begin{DoxyCompactList}\small\item\em Valoarea curentă a potului. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a0d971e0090872575b8f3e87b9cc1108c}{players\+In\+Hand}}
+\begin{DoxyCompactList}\small\item\em Jucători care nu au foldat. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_a7f7c4b5ef54d0ded7dda0fd2030a63b6}{players\+Who\+Can\+Act}}
+\begin{DoxyCompactList}\small\item\em Jucători care mai pot acționa. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_ad8023f2d8ac1293fe824d8c3659ed7d0}{player\+Index}}
+\begin{DoxyCompactList}\small\item\em Indexul botului. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{struct_bot_decision_context_ad8a0a322401e8264857c3af8d5baac5e}{dealer\+Index}}
+\begin{DoxyCompactList}\small\item\em Indexul dealerului. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Datele transmise strategiei pentru alegerea unei acțiuni de bot. 
+
+Contextul conține informații despre cărți, etapa, pot și costul acțiunii. Este furnizat strategiei la fiecare decizie. 
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{struct_bot_decision_context_a52970f13cadd75024524591112a144f2}\label{struct_bot_decision_context_a52970f13cadd75024524591112a144f2}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!call\+Amount@{call\+Amount}}
+\index{call\+Amount@{call\+Amount}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{call\+Amount}{callAmount}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::call\+Amount}
+
+
+
+Suma necesară pentru a egala pariul. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a02e7d6b70b76c45e86241efe439f82f5}\label{struct_bot_decision_context_a02e7d6b70b76c45e86241efe439f82f5}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!community\+Cards@{community\+Cards}}
+\index{community\+Cards@{community\+Cards}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{community\+Cards}{communityCards}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{class_card}{Card}}$>$ Bot\+Decision\+Context\+::community\+Cards}
+
+
+
+Cărțile comune deja distribuite. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_ad8a0a322401e8264857c3af8d5baac5e}\label{struct_bot_decision_context_ad8a0a322401e8264857c3af8d5baac5e}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!dealer\+Index@{dealer\+Index}}
+\index{dealer\+Index@{dealer\+Index}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{dealer\+Index}{dealerIndex}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::dealer\+Index}
+
+
+
+Indexul dealerului. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a1151633975415077915b10cd1e0e327c}\label{struct_bot_decision_context_a1151633975415077915b10cd1e0e327c}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!minimum\+Raise\+Amount@{minimum\+Raise\+Amount}}
+\index{minimum\+Raise\+Amount@{minimum\+Raise\+Amount}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{minimum\+Raise\+Amount}{minimumRaiseAmount}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::minimum\+Raise\+Amount}
+
+
+
+Raise-\/ul minim permis. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a6dffd3b3ad8000070e0f3fff1bc0ddc0}\label{struct_bot_decision_context_a6dffd3b3ad8000070e0f3fff1bc0ddc0}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!player\+Chips@{player\+Chips}}
+\index{player\+Chips@{player\+Chips}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{player\+Chips}{playerChips}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::player\+Chips}
+
+
+
+Fisele botului. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_ad8023f2d8ac1293fe824d8c3659ed7d0}\label{struct_bot_decision_context_ad8023f2d8ac1293fe824d8c3659ed7d0}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!player\+Index@{player\+Index}}
+\index{player\+Index@{player\+Index}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{player\+Index}{playerIndex}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::player\+Index}
+
+
+
+Indexul botului. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a0d971e0090872575b8f3e87b9cc1108c}\label{struct_bot_decision_context_a0d971e0090872575b8f3e87b9cc1108c}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!players\+In\+Hand@{players\+In\+Hand}}
+\index{players\+In\+Hand@{players\+In\+Hand}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{players\+In\+Hand}{playersInHand}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::players\+In\+Hand}
+
+
+
+Jucători care nu au foldat. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a7f7c4b5ef54d0ded7dda0fd2030a63b6}\label{struct_bot_decision_context_a7f7c4b5ef54d0ded7dda0fd2030a63b6}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!players\+Who\+Can\+Act@{players\+Who\+Can\+Act}}
+\index{players\+Who\+Can\+Act@{players\+Who\+Can\+Act}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{players\+Who\+Can\+Act}{playersWhoCanAct}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::players\+Who\+Can\+Act}
+
+
+
+Jucători care mai pot acționa. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a77c70deccc990ff2b01e4b1748908de4}\label{struct_bot_decision_context_a77c70deccc990ff2b01e4b1748908de4}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!pot\+Size@{pot\+Size}}
+\index{pot\+Size@{pot\+Size}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{pot\+Size}{potSize}}
+{\footnotesize\ttfamily int Bot\+Decision\+Context\+::pot\+Size}
+
+
+
+Valoarea curentă a potului. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_a2c3c06410cfb1ecbd42a79c882d4952b}\label{struct_bot_decision_context_a2c3c06410cfb1ecbd42a79c882d4952b}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!private\+Cards@{private\+Cards}}
+\index{private\+Cards@{private\+Cards}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{private\+Cards}{privateCards}}
+{\footnotesize\ttfamily std\+::array$<$\mbox{\hyperlink{class_card}{Card}}, 2$>$ Bot\+Decision\+Context\+::private\+Cards}
+
+
+
+Cărțile private ale botului. 
+
+\mbox{\Hypertarget{struct_bot_decision_context_ae029634df64532ab545dfb67770fa715}\label{struct_bot_decision_context_ae029634df64532ab545dfb67770fa715}} 
+\index{Bot\+Decision\+Context@{Bot\+Decision\+Context}!stage@{stage}}
+\index{stage@{stage}!Bot\+Decision\+Context@{Bot\+Decision\+Context}}
+\subsubsection{\texorpdfstring{stage}{stage}}
+{\footnotesize\ttfamily \mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} Bot\+Decision\+Context\+::stage}
+
+
+
+Etapa curentă a mâinii. 
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Strategies/\mbox{\hyperlink{_bot_decision_context_8h}{Bot\+Decision\+Context.\+h}}\end{DoxyCompactItemize}

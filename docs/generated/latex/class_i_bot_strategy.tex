@@ -1,0 +1,89 @@
+\hypertarget{class_i_bot_strategy}{}\section{I\+Bot\+Strategy Class Reference}
+\label{class_i_bot_strategy}\index{I\+Bot\+Strategy@{I\+Bot\+Strategy}}
+
+
+Contractul unei strategii de decizie pentru bot.  
+
+
+
+
+{\ttfamily \#include $<$Bot\+Decision\+Context.\+h$>$}
+
+Inheritance diagram for I\+Bot\+Strategy\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_i_bot_strategy}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}{$\sim$\+I\+Bot\+Strategy}} ()=default
+\item 
+virtual std\+::pair$<$ \mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}, int $>$ \mbox{\hyperlink{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}{decide\+Action}} (const \mbox{\hyperlink{struct_bot_decision_context}{Bot\+Decision\+Context}} \&context) const =0
+\begin{DoxyCompactList}\small\item\em Alege acțiunea și suma asociată pentru bot. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}{$\sim$\+I\+Bot\+Strategy}} ()=default
+\item 
+virtual std\+::pair$<$ \mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}, int $>$ \mbox{\hyperlink{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}{decide\+Action}} (const \mbox{\hyperlink{struct_bot_decision_context}{Bot\+Decision\+Context}} \&context) const =0
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Contractul unei strategii de decizie pentru bot. 
+
+Implementările aleg o acțiune pe baza contextului primit. Alegerea strategiei concrete este responsabilitatea fabricii de strategii. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}\label{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}} 
+\index{I\+Bot\+Strategy@{I\+Bot\+Strategy}!````~I\+Bot\+Strategy@{$\sim$\+I\+Bot\+Strategy}}
+\index{````~I\+Bot\+Strategy@{$\sim$\+I\+Bot\+Strategy}!I\+Bot\+Strategy@{I\+Bot\+Strategy}}
+\subsubsection{\texorpdfstring{$\sim$\+I\+Bot\+Strategy()}{~IBotStrategy()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily virtual I\+Bot\+Strategy\+::$\sim$\+I\+Bot\+Strategy (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+\mbox{\Hypertarget{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}\label{class_i_bot_strategy_ae4f4f680ef7adbaa84cc5d65ff06d703}} 
+\index{I\+Bot\+Strategy@{I\+Bot\+Strategy}!````~I\+Bot\+Strategy@{$\sim$\+I\+Bot\+Strategy}}
+\index{````~I\+Bot\+Strategy@{$\sim$\+I\+Bot\+Strategy}!I\+Bot\+Strategy@{I\+Bot\+Strategy}}
+\subsubsection{\texorpdfstring{$\sim$\+I\+Bot\+Strategy()}{~IBotStrategy()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily virtual I\+Bot\+Strategy\+::$\sim$\+I\+Bot\+Strategy (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}\label{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}} 
+\index{I\+Bot\+Strategy@{I\+Bot\+Strategy}!decide\+Action@{decide\+Action}}
+\index{decide\+Action@{decide\+Action}!I\+Bot\+Strategy@{I\+Bot\+Strategy}}
+\subsubsection{\texorpdfstring{decide\+Action()}{decideAction()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily virtual std\+::pair$<$\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}, int$>$ I\+Bot\+Strategy\+::decide\+Action (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_bot_decision_context}{Bot\+Decision\+Context}} \&}]{context }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{class_hard_strategy_abf695624c46b5b428f5c7282b271b953}{Hard\+Strategy}}, \mbox{\hyperlink{class_easy_strategy_a3bd735c311c830a8604750b4bda276ed}{Easy\+Strategy}}, \mbox{\hyperlink{class_hard_strategy_abf695624c46b5b428f5c7282b271b953}{Hard\+Strategy}}, and \mbox{\hyperlink{class_medium_strategy_aba011e9897ffcdfacb4a2570d9adb0c7}{Medium\+Strategy}}.
+
+\mbox{\Hypertarget{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}\label{class_i_bot_strategy_a5f174ac09e1f74735ea528ffb735fd66}} 
+\index{I\+Bot\+Strategy@{I\+Bot\+Strategy}!decide\+Action@{decide\+Action}}
+\index{decide\+Action@{decide\+Action}!I\+Bot\+Strategy@{I\+Bot\+Strategy}}
+\subsubsection{\texorpdfstring{decide\+Action()}{decideAction()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily virtual std\+::pair$<$\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}, int$>$ I\+Bot\+Strategy\+::decide\+Action (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_bot_decision_context}{Bot\+Decision\+Context}} \&}]{context }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Alege acțiunea și suma asociată pentru bot. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em context} & Starea relevantă a jocului. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Perechea formată din acțiune și sumă. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_hard_strategy_abf695624c46b5b428f5c7282b271b953}{Hard\+Strategy}}, \mbox{\hyperlink{class_easy_strategy_a3bd735c311c830a8604750b4bda276ed}{Easy\+Strategy}}, \mbox{\hyperlink{class_hard_strategy_abf695624c46b5b428f5c7282b271b953}{Hard\+Strategy}}, and \mbox{\hyperlink{class_medium_strategy_aba011e9897ffcdfacb4a2570d9adb0c7}{Medium\+Strategy}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Strategies/\mbox{\hyperlink{_bot_decision_context_8h}{Bot\+Decision\+Context.\+h}}\item 
+Poker\+Logic/\+Strategies/\mbox{\hyperlink{_i_bot_strategy_8h}{I\+Bot\+Strategy.\+h}}\end{DoxyCompactItemize}

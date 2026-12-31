@@ -1,0 +1,156 @@
+\hypertarget{class_poker_table}{}\section{Poker\+Table Class Reference}
+\label{class_poker_table}\index{Poker\+Table@{Poker\+Table}}
+
+
+{\ttfamily \#include $<$Poker\+Table.\+h$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_poker_table_a5fac42b2840b63d300206a69a65bc01f}{Poker\+Table}} (const std\+::string \&player\+Name, \mbox{\hyperlink{_bot_difficulty_8h_a663225358d044df6ab1367fef4b63ef8}{Bot\+Difficulty}} difficulty)
+\item 
+void \mbox{\hyperlink{class_poker_table_abd4880e3a6dbd3abc818235d265d558e}{start\+Hand}} ()
+\item 
+bool \mbox{\hyperlink{class_poker_table_adae7342c21db87a0949cbd562c580146}{process\+Action}} (int player\+Index, \mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}} action, int amount)
+\item 
+bool \mbox{\hyperlink{class_poker_table_a82057e2cb26a5835a0b40eb9173ce3d8}{process\+Next\+Bot\+Turn}} ()
+\item 
+int \mbox{\hyperlink{class_poker_table_aca06aa232be39e3b257499d9c1b694dc}{get\+Current\+Player\+Index}} () const
+\item 
+const std\+::array$<$ \mbox{\hyperlink{class_player}{Player}}, 5 $>$ \& \mbox{\hyperlink{class_poker_table_a672310a2f0a862cdef1cb83f9cba4667}{get\+Players}} () const
+\item 
+const std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \& \mbox{\hyperlink{class_poker_table_a9eaba95a68c41eaeb416a17fe6f122ca}{get\+Community\+Cards}} () const
+\item 
+\mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} \mbox{\hyperlink{class_poker_table_ad80ca3c959da633fa451f3599fc721b3}{get\+Current\+Stage}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_a5d4d4c5148baedf4ea8c74092e5e281a}{get\+Pot}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_abdb683aa74b77414d970dfaac16d4ab4}{get\+Current\+Bet}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_ab91f66ddcfdccc094bee782ab9f28361}{get\+Minimum\+Raise\+Amount}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_a341e0baa2062baad756eb8831bfa90c6}{get\+Dealer\+Index}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_a7ad1d37e801bad44474b0c024bc06c09}{get\+Small\+Blind\+Player\+Index}} () const
+\item 
+int \mbox{\hyperlink{class_poker_table_a95dd289efad4b93e1b7b786366788a74}{get\+Big\+Blind\+Player\+Index}} () const
+\item 
+const std\+::optional$<$ \mbox{\hyperlink{struct_showdown_result}{Showdown\+Result}} $>$ \& \mbox{\hyperlink{class_poker_table_afd7f6714a472bd89c8b9f9cdf1bb8cf0}{get\+Showdown\+Result}} () const
+\item 
+bool \mbox{\hyperlink{class_poker_table_a4ea64ee3ea202d3f1eba03d1c1779c35}{is\+Game\+Over}} () const
+\item 
+std\+::vector$<$ \mbox{\hyperlink{struct_game_event}{Game\+Event}} $>$ \mbox{\hyperlink{class_poker_table_a6971e323720573e9bfbc94f07eafb552}{take\+Events}} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_poker_table_a5fac42b2840b63d300206a69a65bc01f}\label{class_poker_table_a5fac42b2840b63d300206a69a65bc01f}} 
+\index{Poker\+Table@{Poker\+Table}!Poker\+Table@{Poker\+Table}}
+\index{Poker\+Table@{Poker\+Table}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{Poker\+Table()}{PokerTable()}}
+{\footnotesize\ttfamily Poker\+Table\+::\+Poker\+Table (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{player\+Name,  }\item[{\mbox{\hyperlink{_bot_difficulty_8h_a663225358d044df6ab1367fef4b63ef8}{Bot\+Difficulty}}}]{difficulty }\end{DoxyParamCaption})}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_poker_table_a95dd289efad4b93e1b7b786366788a74}\label{class_poker_table_a95dd289efad4b93e1b7b786366788a74}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Big\+Blind\+Player\+Index@{get\+Big\+Blind\+Player\+Index}}
+\index{get\+Big\+Blind\+Player\+Index@{get\+Big\+Blind\+Player\+Index}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Big\+Blind\+Player\+Index()}{getBigBlindPlayerIndex()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Big\+Blind\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a9eaba95a68c41eaeb416a17fe6f122ca}\label{class_poker_table_a9eaba95a68c41eaeb416a17fe6f122ca}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Community\+Cards@{get\+Community\+Cards}}
+\index{get\+Community\+Cards@{get\+Community\+Cards}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Community\+Cards()}{getCommunityCards()}}
+{\footnotesize\ttfamily const std\+::vector$<$\mbox{\hyperlink{class_card}{Card}}$>$\& Poker\+Table\+::get\+Community\+Cards (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_abdb683aa74b77414d970dfaac16d4ab4}\label{class_poker_table_abdb683aa74b77414d970dfaac16d4ab4}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Current\+Bet@{get\+Current\+Bet}}
+\index{get\+Current\+Bet@{get\+Current\+Bet}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Current\+Bet()}{getCurrentBet()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Current\+Bet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_aca06aa232be39e3b257499d9c1b694dc}\label{class_poker_table_aca06aa232be39e3b257499d9c1b694dc}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Current\+Player\+Index@{get\+Current\+Player\+Index}}
+\index{get\+Current\+Player\+Index@{get\+Current\+Player\+Index}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Current\+Player\+Index()}{getCurrentPlayerIndex()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Current\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_ad80ca3c959da633fa451f3599fc721b3}\label{class_poker_table_ad80ca3c959da633fa451f3599fc721b3}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Current\+Stage@{get\+Current\+Stage}}
+\index{get\+Current\+Stage@{get\+Current\+Stage}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Current\+Stage()}{getCurrentStage()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} Poker\+Table\+::get\+Current\+Stage (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a341e0baa2062baad756eb8831bfa90c6}\label{class_poker_table_a341e0baa2062baad756eb8831bfa90c6}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Dealer\+Index@{get\+Dealer\+Index}}
+\index{get\+Dealer\+Index@{get\+Dealer\+Index}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Dealer\+Index()}{getDealerIndex()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Dealer\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_ab91f66ddcfdccc094bee782ab9f28361}\label{class_poker_table_ab91f66ddcfdccc094bee782ab9f28361}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Minimum\+Raise\+Amount@{get\+Minimum\+Raise\+Amount}}
+\index{get\+Minimum\+Raise\+Amount@{get\+Minimum\+Raise\+Amount}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Minimum\+Raise\+Amount()}{getMinimumRaiseAmount()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Minimum\+Raise\+Amount (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a672310a2f0a862cdef1cb83f9cba4667}\label{class_poker_table_a672310a2f0a862cdef1cb83f9cba4667}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Players@{get\+Players}}
+\index{get\+Players@{get\+Players}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Players()}{getPlayers()}}
+{\footnotesize\ttfamily const std\+::array$<$\mbox{\hyperlink{class_player}{Player}}, 5$>$\& Poker\+Table\+::get\+Players (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a5d4d4c5148baedf4ea8c74092e5e281a}\label{class_poker_table_a5d4d4c5148baedf4ea8c74092e5e281a}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Pot@{get\+Pot}}
+\index{get\+Pot@{get\+Pot}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Pot()}{getPot()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Pot (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_afd7f6714a472bd89c8b9f9cdf1bb8cf0}\label{class_poker_table_afd7f6714a472bd89c8b9f9cdf1bb8cf0}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Showdown\+Result@{get\+Showdown\+Result}}
+\index{get\+Showdown\+Result@{get\+Showdown\+Result}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Showdown\+Result()}{getShowdownResult()}}
+{\footnotesize\ttfamily const std\+::optional$<$\mbox{\hyperlink{struct_showdown_result}{Showdown\+Result}}$>$\& Poker\+Table\+::get\+Showdown\+Result (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a7ad1d37e801bad44474b0c024bc06c09}\label{class_poker_table_a7ad1d37e801bad44474b0c024bc06c09}} 
+\index{Poker\+Table@{Poker\+Table}!get\+Small\+Blind\+Player\+Index@{get\+Small\+Blind\+Player\+Index}}
+\index{get\+Small\+Blind\+Player\+Index@{get\+Small\+Blind\+Player\+Index}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{get\+Small\+Blind\+Player\+Index()}{getSmallBlindPlayerIndex()}}
+{\footnotesize\ttfamily int Poker\+Table\+::get\+Small\+Blind\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_a4ea64ee3ea202d3f1eba03d1c1779c35}\label{class_poker_table_a4ea64ee3ea202d3f1eba03d1c1779c35}} 
+\index{Poker\+Table@{Poker\+Table}!is\+Game\+Over@{is\+Game\+Over}}
+\index{is\+Game\+Over@{is\+Game\+Over}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{is\+Game\+Over()}{isGameOver()}}
+{\footnotesize\ttfamily bool Poker\+Table\+::is\+Game\+Over (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_poker_table_adae7342c21db87a0949cbd562c580146}\label{class_poker_table_adae7342c21db87a0949cbd562c580146}} 
+\index{Poker\+Table@{Poker\+Table}!process\+Action@{process\+Action}}
+\index{process\+Action@{process\+Action}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{process\+Action()}{processAction()}}
+{\footnotesize\ttfamily bool Poker\+Table\+::process\+Action (\begin{DoxyParamCaption}\item[{int}]{player\+Index,  }\item[{\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}}]{action,  }\item[{int}]{amount }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_poker_table_a82057e2cb26a5835a0b40eb9173ce3d8}\label{class_poker_table_a82057e2cb26a5835a0b40eb9173ce3d8}} 
+\index{Poker\+Table@{Poker\+Table}!process\+Next\+Bot\+Turn@{process\+Next\+Bot\+Turn}}
+\index{process\+Next\+Bot\+Turn@{process\+Next\+Bot\+Turn}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{process\+Next\+Bot\+Turn()}{processNextBotTurn()}}
+{\footnotesize\ttfamily bool Poker\+Table\+::process\+Next\+Bot\+Turn (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_poker_table_abd4880e3a6dbd3abc818235d265d558e}\label{class_poker_table_abd4880e3a6dbd3abc818235d265d558e}} 
+\index{Poker\+Table@{Poker\+Table}!start\+Hand@{start\+Hand}}
+\index{start\+Hand@{start\+Hand}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{start\+Hand()}{startHand()}}
+{\footnotesize\ttfamily void Poker\+Table\+::start\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_poker_table_a6971e323720573e9bfbc94f07eafb552}\label{class_poker_table_a6971e323720573e9bfbc94f07eafb552}} 
+\index{Poker\+Table@{Poker\+Table}!take\+Events@{take\+Events}}
+\index{take\+Events@{take\+Events}!Poker\+Table@{Poker\+Table}}
+\subsubsection{\texorpdfstring{take\+Events()}{takeEvents()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{struct_game_event}{Game\+Event}}$>$ Poker\+Table\+::take\+Events (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Models/\mbox{\hyperlink{_poker_table_8h}{Poker\+Table.\+h}}\end{DoxyCompactItemize}

@@ -1,0 +1,41 @@
+\hypertarget{class_showdown_resolver}{}\section{Showdown\+Resolver Class Reference}
+\label{class_showdown_resolver}\index{Showdown\+Resolver@{Showdown\+Resolver}}
+
+
+{\ttfamily \#include $<$Showdown\+Resolver.\+h$>$}
+
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::vector$<$ \mbox{\hyperlink{struct_showdown_player_result}{Showdown\+Player\+Result}} $>$ \mbox{\hyperlink{class_showdown_resolver_a04968e232050e3cb8e069949f766fa43}{evaluate\+Players}} (const std\+::array$<$ \mbox{\hyperlink{class_player}{Player}}, 5 $>$ \&players, const std\+::vector$<$ \mbox{\hyperlink{struct_pot}{Pot}} $>$ \&pots, const std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \&community\+Cards)
+\begin{DoxyCompactList}\small\item\em Evaluează o singură dată fiecare jucător eligibil pentru poturi. \end{DoxyCompactList}\item 
+static std\+::vector$<$ int $>$ \mbox{\hyperlink{class_showdown_resolver_ac1bde6d3a56556f2ec52b0e38d059dd4}{determine\+Winners}} (const \mbox{\hyperlink{struct_pot}{Pot}} \&pot, const std\+::vector$<$ \mbox{\hyperlink{struct_showdown_player_result}{Showdown\+Player\+Result}} $>$ \&evaluated\+Players)
+\begin{DoxyCompactList}\small\item\em Determină câștigătorii unui pot, inclusiv egalitățile. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_showdown_resolver_ac1bde6d3a56556f2ec52b0e38d059dd4}\label{class_showdown_resolver_ac1bde6d3a56556f2ec52b0e38d059dd4}} 
+\index{Showdown\+Resolver@{Showdown\+Resolver}!determine\+Winners@{determine\+Winners}}
+\index{determine\+Winners@{determine\+Winners}!Showdown\+Resolver@{Showdown\+Resolver}}
+\subsubsection{\texorpdfstring{determine\+Winners()}{determineWinners()}}
+{\footnotesize\ttfamily static std\+::vector$<$int$>$ Showdown\+Resolver\+::determine\+Winners (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_pot}{Pot}} \&}]{pot,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{struct_showdown_player_result}{Showdown\+Player\+Result}} $>$ \&}]{evaluated\+Players }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Determină câștigătorii unui pot, inclusiv egalitățile. 
+
+\mbox{\Hypertarget{class_showdown_resolver_a04968e232050e3cb8e069949f766fa43}\label{class_showdown_resolver_a04968e232050e3cb8e069949f766fa43}} 
+\index{Showdown\+Resolver@{Showdown\+Resolver}!evaluate\+Players@{evaluate\+Players}}
+\index{evaluate\+Players@{evaluate\+Players}!Showdown\+Resolver@{Showdown\+Resolver}}
+\subsubsection{\texorpdfstring{evaluate\+Players()}{evaluatePlayers()}}
+{\footnotesize\ttfamily static std\+::vector$<$\mbox{\hyperlink{struct_showdown_player_result}{Showdown\+Player\+Result}}$>$ Showdown\+Resolver\+::evaluate\+Players (\begin{DoxyParamCaption}\item[{const std\+::array$<$ \mbox{\hyperlink{class_player}{Player}}, 5 $>$ \&}]{players,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{struct_pot}{Pot}} $>$ \&}]{pots,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \&}]{community\+Cards }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Evaluează o singură dată fiecare jucător eligibil pentru poturi. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Evaluation/\mbox{\hyperlink{_showdown_resolver_8h}{Showdown\+Resolver.\+h}}\end{DoxyCompactItemize}

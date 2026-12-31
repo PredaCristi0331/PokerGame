@@ -1,0 +1,13 @@
+\hypertarget{index_overview}{}\section{Prezentare}\label{index_overview}
+Aplicația este un joc Poker. Interfața grafică folosește \mbox{\hyperlink{class_i_game}{I\+Game}} pentru a porni o mână, a trimite acțiunile jucătorului și a interoga starea partidei. Modificările sunt comunicate prin \mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}}.\hypertarget{index_usage}{}\section{Flux de utilizare}\label{index_usage}
+
+\begin{DoxyItemize}
+\item Creați jocul prin \mbox{\hyperlink{class_i_game_a206a2ad5ec5f36b36bb29bac0e0c1bca}{I\+Game\+::create\+Game()}}.
+\item Înregistrați un obiect care implementează \mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}}.
+\item Porniți mâna prin \mbox{\hyperlink{class_i_game_a51c41d7f9b963f537569aadd9c32de0d}{I\+Game\+::start\+Hand()}}.
+\item Trimiteți acțiunile prin \mbox{\hyperlink{class_i_game_a7b746e4b011cb3a759d03cd14b570622}{I\+Game\+::perform\+Action()}}.
+\item Actualizați interfața la notificările listener-\/ului.
+\item Eliminați listener-\/ul când nu mai trebuie să primească evenimente.
+\end{DoxyItemize}\hypertarget{index_data}{}\section{Date expuse de A\+PI}\label{index_data}
+\mbox{\hyperlink{class_i_game}{I\+Game}} oferă informații despre jucători prin \mbox{\hyperlink{struct_player_info}{Player\+Info}}, despre cărțile comune și despre etapa curentă. După showdown, rezultatul este disponibil prin \mbox{\hyperlink{struct_showdown_result}{Showdown\+Result}}.\hypertarget{index_strategy}{}\section{Strategia botului}\label{index_strategy}
+Dacă interfața strategiei face parte din A\+P\+I-\/ul public, botul primește un \mbox{\hyperlink{struct_bot_decision_context}{Bot\+Decision\+Context}} și alege o acțiune prin \mbox{\hyperlink{class_i_bot_strategy}{I\+Bot\+Strategy}}. Strategia concretă și detaliile implementării interne nu sunt descrise aici decât dacă sunt expuse oficial prin A\+PI. 

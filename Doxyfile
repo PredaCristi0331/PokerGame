@@ -1,0 +1,7 @@
+PROJECT_NAME           = "Poker"
+OUTPUT_DIRECTORY       = docs/generated
+INPUT                  = PokerLogic docs
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.hpp *.dox
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES

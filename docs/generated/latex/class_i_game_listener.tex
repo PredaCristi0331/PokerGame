@@ -1,0 +1,155 @@
+\hypertarget{class_i_game_listener}{}\section{I\+Game\+Listener Class Reference}
+\label{class_i_game_listener}\index{I\+Game\+Listener@{I\+Game\+Listener}}
+
+
+Interfață pentru obiectele interesate de evenimentele jocului.  
+
+
+
+
+{\ttfamily \#include $<$I\+Game\+Listener.\+h$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_i_game_listener_aa75029cbc38192375b5fcf175eebca54}{$\sim$\+I\+Game\+Listener}} ()=default
+\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a57b5074e4be79169ca57d99d6d92b4f0}{on\+Player\+Action}} (int player\+Index, \mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}} action, int amount)=0
+\begin{DoxyCompactList}\small\item\em Notifică executarea unei acțiuni de către un jucător. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a50a7c3776146a59e78e031cfd62c2cfa}{on\+Stage\+Changed}} (\mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} stage)=0
+\begin{DoxyCompactList}\small\item\em Notifică schimbarea etapei mâinii. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a2929743bee97bfc3f1e92327b1ee76d9}{on\+Community\+Cards\+Dealt}} (const std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \&cards)=0
+\begin{DoxyCompactList}\small\item\em Notifică distribuirea cărților comune. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_ad2260216bccc3e931ea981d540ca3668}{on\+Pot\+Updated}} (int pot)=0
+\begin{DoxyCompactList}\small\item\em Notifică valoarea actualizată a potului. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a55ebaf7fc56621d8203e719310480f89}{on\+Current\+Player\+Changed}} (int player\+Index)=0
+\begin{DoxyCompactList}\small\item\em Notifică schimbarea jucătorului curent. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_ad5482bbc04af0a8fb74bfd23a280d669}{on\+Hand\+Ended}} ()=0
+\begin{DoxyCompactList}\small\item\em Notifică încheierea mâinii. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a0381ed916e597d6dba969a7ca44152d8}{on\+Player\+Chips\+Updated}} (int player\+Index, int chips)=0
+\begin{DoxyCompactList}\small\item\em Notifică actualizarea fiselor unui jucător. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_i_game_listener_a384a7018ac026a9bac3e6510f61686c9}{on\+Showdown}} ()=0
+\begin{DoxyCompactList}\small\item\em Notifică începutul evaluării showdown-\/ului. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Interfață pentru obiectele interesate de evenimentele jocului. 
+
+Clasele care implementează această interfață pot fi înregistrate prin \mbox{\hyperlink{class_i_game_a5814d68e09047277b0192d70d7f2393b}{I\+Game\+::add\+Listener()}}. Notificările descriu schimbări produse în joc, precum acțiuni, tranziții de etapă și actualizări ale potului. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_i_game_listener_aa75029cbc38192375b5fcf175eebca54}\label{class_i_game_listener_aa75029cbc38192375b5fcf175eebca54}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!````~I\+Game\+Listener@{$\sim$\+I\+Game\+Listener}}
+\index{````~I\+Game\+Listener@{$\sim$\+I\+Game\+Listener}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{$\sim$\+I\+Game\+Listener()}{~IGameListener()}}
+{\footnotesize\ttfamily virtual I\+Game\+Listener\+::$\sim$\+I\+Game\+Listener (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_i_game_listener_a2929743bee97bfc3f1e92327b1ee76d9}\label{class_i_game_listener_a2929743bee97bfc3f1e92327b1ee76d9}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Community\+Cards\+Dealt@{on\+Community\+Cards\+Dealt}}
+\index{on\+Community\+Cards\+Dealt@{on\+Community\+Cards\+Dealt}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Community\+Cards\+Dealt()}{onCommunityCardsDealt()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Community\+Cards\+Dealt (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \&}]{cards }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică distribuirea cărților comune. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cards} & Cărțile distribuite în această notificare. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_i_game_listener_a55ebaf7fc56621d8203e719310480f89}\label{class_i_game_listener_a55ebaf7fc56621d8203e719310480f89}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Current\+Player\+Changed@{on\+Current\+Player\+Changed}}
+\index{on\+Current\+Player\+Changed@{on\+Current\+Player\+Changed}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Current\+Player\+Changed()}{onCurrentPlayerChanged()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Current\+Player\+Changed (\begin{DoxyParamCaption}\item[{int}]{player\+Index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică schimbarea jucătorului curent. 
+
+\mbox{\Hypertarget{class_i_game_listener_ad5482bbc04af0a8fb74bfd23a280d669}\label{class_i_game_listener_ad5482bbc04af0a8fb74bfd23a280d669}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Hand\+Ended@{on\+Hand\+Ended}}
+\index{on\+Hand\+Ended@{on\+Hand\+Ended}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Hand\+Ended()}{onHandEnded()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Hand\+Ended (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică încheierea mâinii. 
+
+\mbox{\Hypertarget{class_i_game_listener_a57b5074e4be79169ca57d99d6d92b4f0}\label{class_i_game_listener_a57b5074e4be79169ca57d99d6d92b4f0}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Player\+Action@{on\+Player\+Action}}
+\index{on\+Player\+Action@{on\+Player\+Action}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Player\+Action()}{onPlayerAction()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Player\+Action (\begin{DoxyParamCaption}\item[{int}]{player\+Index,  }\item[{\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}}]{action,  }\item[{int}]{amount }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică executarea unei acțiuni de către un jucător. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em player\+Index} & Indexul jucătorului. \\
+\hline
+{\em action} & Acțiunea executată. \\
+\hline
+{\em amount} & Suma asociată acțiunii, conform logicii jocului. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_i_game_listener_a0381ed916e597d6dba969a7ca44152d8}\label{class_i_game_listener_a0381ed916e597d6dba969a7ca44152d8}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Player\+Chips\+Updated@{on\+Player\+Chips\+Updated}}
+\index{on\+Player\+Chips\+Updated@{on\+Player\+Chips\+Updated}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Player\+Chips\+Updated()}{onPlayerChipsUpdated()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Player\+Chips\+Updated (\begin{DoxyParamCaption}\item[{int}]{player\+Index,  }\item[{int}]{chips }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică actualizarea fiselor unui jucător. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em player\+Index} & Indexul jucătorului. \\
+\hline
+{\em chips} & Numărul actual de fise. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_i_game_listener_ad2260216bccc3e931ea981d540ca3668}\label{class_i_game_listener_ad2260216bccc3e931ea981d540ca3668}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Pot\+Updated@{on\+Pot\+Updated}}
+\index{on\+Pot\+Updated@{on\+Pot\+Updated}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Pot\+Updated()}{onPotUpdated()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Pot\+Updated (\begin{DoxyParamCaption}\item[{int}]{pot }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică valoarea actualizată a potului. 
+
+\mbox{\Hypertarget{class_i_game_listener_a384a7018ac026a9bac3e6510f61686c9}\label{class_i_game_listener_a384a7018ac026a9bac3e6510f61686c9}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Showdown@{on\+Showdown}}
+\index{on\+Showdown@{on\+Showdown}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Showdown()}{onShowdown()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Showdown (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică începutul evaluării showdown-\/ului. 
+
+\mbox{\Hypertarget{class_i_game_listener_a50a7c3776146a59e78e031cfd62c2cfa}\label{class_i_game_listener_a50a7c3776146a59e78e031cfd62c2cfa}} 
+\index{I\+Game\+Listener@{I\+Game\+Listener}!on\+Stage\+Changed@{on\+Stage\+Changed}}
+\index{on\+Stage\+Changed@{on\+Stage\+Changed}!I\+Game\+Listener@{I\+Game\+Listener}}
+\subsubsection{\texorpdfstring{on\+Stage\+Changed()}{onStageChanged()}}
+{\footnotesize\ttfamily virtual void I\+Game\+Listener\+::on\+Stage\+Changed (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}}}]{stage }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Notifică schimbarea etapei mâinii. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+A\+P\+I/\+Interfaces/\mbox{\hyperlink{_i_game_listener_8h}{I\+Game\+Listener.\+h}}\end{DoxyCompactItemize}

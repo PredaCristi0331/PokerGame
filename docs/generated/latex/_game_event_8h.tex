@@ -1,0 +1,69 @@
+\hypertarget{_game_event_8h}{}\section{Poker\+Logic/\+Game/\+Game\+Event.h File Reference}
+\label{_game_event_8h}\index{Poker\+Logic/\+Game/\+Game\+Event.\+h@{Poker\+Logic/\+Game/\+Game\+Event.\+h}}
+{\ttfamily \#include \char`\"{}../\+Enums/\+Game\+Stage.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}../\+Enums/\+Player\+Action.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}../\+Models/\+Card.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+\subsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_game_event}{Game\+Event}}
+\end{DoxyCompactItemize}
+\subsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1}{Game\+Event\+Type}} \{ \newline
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a9e4436af5cb762322adb17a16941b7b2}{Game\+Event\+Type\+::\+Player\+Action}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a24fd5e4313114b91d28efc2e88b76d08}{Game\+Event\+Type\+::\+Stage\+Changed}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1aeb5c8a89efc770400057a9b172825500}{Game\+Event\+Type\+::\+Community\+Cards\+Dealt}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a039c84330d49490d26d9ab1a6791582d}{Game\+Event\+Type\+::\+Pot\+Updated}}, 
+\newline
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a61c74296e6f0cb6cd49beca2f9624594}{Game\+Event\+Type\+::\+Current\+Player\+Changed}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1adbd62240f6da6bd477e633e483b5e28f}{Game\+Event\+Type\+::\+Hand\+Ended}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1abc4380f71e5ab115d9d812d44b2251e4}{Game\+Event\+Type\+::\+Player\+Chips\+Updated}}, 
+\mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a13cbcafc683e1f2a2d037dddea2935f1}{Game\+Event\+Type\+::\+Showdown}}
+ \}
+\end{DoxyCompactItemize}
+
+
+\subsection{Enumeration Type Documentation}
+\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1}} 
+\index{Game\+Event.\+h@{Game\+Event.\+h}!Game\+Event\+Type@{Game\+Event\+Type}}
+\index{Game\+Event\+Type@{Game\+Event\+Type}!Game\+Event.\+h@{Game\+Event.\+h}}
+\subsubsection{\texorpdfstring{Game\+Event\+Type}{GameEventType}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1}{Game\+Event\+Type}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Player\+Action@{Player\+Action}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Player\+Action@{Player\+Action}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a9e4436af5cb762322adb17a16941b7b2}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a9e4436af5cb762322adb17a16941b7b2}} 
+Player\+Action&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Stage\+Changed@{Stage\+Changed}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Stage\+Changed@{Stage\+Changed}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a24fd5e4313114b91d28efc2e88b76d08}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a24fd5e4313114b91d28efc2e88b76d08}} 
+Stage\+Changed&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Community\+Cards\+Dealt@{Community\+Cards\+Dealt}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Community\+Cards\+Dealt@{Community\+Cards\+Dealt}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1aeb5c8a89efc770400057a9b172825500}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1aeb5c8a89efc770400057a9b172825500}} 
+Community\+Cards\+Dealt&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Pot\+Updated@{Pot\+Updated}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Pot\+Updated@{Pot\+Updated}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a039c84330d49490d26d9ab1a6791582d}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a039c84330d49490d26d9ab1a6791582d}} 
+Pot\+Updated&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Current\+Player\+Changed@{Current\+Player\+Changed}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Current\+Player\+Changed@{Current\+Player\+Changed}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a61c74296e6f0cb6cd49beca2f9624594}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a61c74296e6f0cb6cd49beca2f9624594}} 
+Current\+Player\+Changed&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Hand\+Ended@{Hand\+Ended}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Hand\+Ended@{Hand\+Ended}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1adbd62240f6da6bd477e633e483b5e28f}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1adbd62240f6da6bd477e633e483b5e28f}} 
+Hand\+Ended&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Player\+Chips\+Updated@{Player\+Chips\+Updated}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Player\+Chips\+Updated@{Player\+Chips\+Updated}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1abc4380f71e5ab115d9d812d44b2251e4}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1abc4380f71e5ab115d9d812d44b2251e4}} 
+Player\+Chips\+Updated&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Showdown@{Showdown}!Game\+Event.\+h@{Game\+Event.\+h}}\index{Game\+Event.\+h@{Game\+Event.\+h}!Showdown@{Showdown}}}\mbox{\Hypertarget{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a13cbcafc683e1f2a2d037dddea2935f1}\label{_game_event_8h_a65eb439bcb7f1e05d54c7cad49acfde1a13cbcafc683e1f2a2d037dddea2935f1}} 
+Showdown&\\
+\hline
+
+\end{DoxyEnumFields}

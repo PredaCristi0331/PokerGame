@@ -1,0 +1,130 @@
+\hypertarget{class_player}{}\section{Player Class Reference}
+\label{class_player}\index{Player@{Player}}
+
+
+{\ttfamily \#include $<$Player.\+h$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_player_ac7f657e668e31528370c2ece5d76d500}{Player}} (const std\+::string \&name, \mbox{\hyperlink{_player_type_8h_abe590f3c9109f404f003d5d7e4f0fccf}{Player\+Type}} player\+Type, int chips)
+\item 
+std\+::string \mbox{\hyperlink{class_player_a73e4ff2d70e62ca7e3be1d9b4ad9de85}{get\+Name}} () const
+\item 
+\mbox{\hyperlink{_player_type_8h_abe590f3c9109f404f003d5d7e4f0fccf}{Player\+Type}} \mbox{\hyperlink{class_player_ad8c11f93daa076d7ee15c3a6579fc8ea}{get\+Player\+Type}} () const
+\item 
+int \mbox{\hyperlink{class_player_ab5dda1548f77e1c348619465e67ba519}{get\+Chips}} () const
+\item 
+\mbox{\hyperlink{_player_status_8h_af53b6d0617046f6acfe6f2bf96e5d71c}{Player\+Status}} \mbox{\hyperlink{class_player_a4af7afe8c59f20faebe6d2c8a137c6a5}{get\+Status}} () const
+\item 
+const std\+::optional$<$ std\+::array$<$ \mbox{\hyperlink{class_card}{Card}}, 2 $>$ $>$ \& \mbox{\hyperlink{class_player_af20e63bd7529bbd079010db8f8c88644}{get\+Private\+Cards}} () const
+\item 
+int \mbox{\hyperlink{class_player_a2e79a394287420f81efdc0168bf8a32c}{get\+Current\+Bet\+Round}} () const
+\item 
+int \mbox{\hyperlink{class_player_a6b14b63fcdb06c15d82852652897eace}{get\+Total\+Contribution\+Hand}} () const
+\item 
+void \mbox{\hyperlink{class_player_abfc482298fb3b76956a620bb040774c4}{add\+Chips}} (int amount)
+\item 
+void \mbox{\hyperlink{class_player_afafe2a0119ed58c19b05cd7506609721}{deduct\+Chips}} (int amount)
+\item 
+void \mbox{\hyperlink{class_player_ad4b6253a0c59bf4020d400af5f443eae}{set\+Private\+Cards}} (const std\+::array$<$ \mbox{\hyperlink{class_card}{Card}}, 2 $>$ \&cards)
+\item 
+void \mbox{\hyperlink{class_player_a61f9a9ff223def9588ca786d008d9e58}{clear\+Private\+Cards}} ()
+\end{DoxyCompactItemize}
+\subsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_player_a18160741541c98e63652d2f860fdea3a}{Poker\+Table}}
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_player_ac7f657e668e31528370c2ece5d76d500}\label{class_player_ac7f657e668e31528370c2ece5d76d500}} 
+\index{Player@{Player}!Player@{Player}}
+\index{Player@{Player}!Player@{Player}}
+\subsubsection{\texorpdfstring{Player()}{Player()}}
+{\footnotesize\ttfamily Player\+::\+Player (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{\mbox{\hyperlink{_player_type_8h_abe590f3c9109f404f003d5d7e4f0fccf}{Player\+Type}}}]{player\+Type,  }\item[{int}]{chips }\end{DoxyParamCaption})}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_player_abfc482298fb3b76956a620bb040774c4}\label{class_player_abfc482298fb3b76956a620bb040774c4}} 
+\index{Player@{Player}!add\+Chips@{add\+Chips}}
+\index{add\+Chips@{add\+Chips}!Player@{Player}}
+\subsubsection{\texorpdfstring{add\+Chips()}{addChips()}}
+{\footnotesize\ttfamily void Player\+::add\+Chips (\begin{DoxyParamCaption}\item[{int}]{amount }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_player_a61f9a9ff223def9588ca786d008d9e58}\label{class_player_a61f9a9ff223def9588ca786d008d9e58}} 
+\index{Player@{Player}!clear\+Private\+Cards@{clear\+Private\+Cards}}
+\index{clear\+Private\+Cards@{clear\+Private\+Cards}!Player@{Player}}
+\subsubsection{\texorpdfstring{clear\+Private\+Cards()}{clearPrivateCards()}}
+{\footnotesize\ttfamily void Player\+::clear\+Private\+Cards (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_player_afafe2a0119ed58c19b05cd7506609721}\label{class_player_afafe2a0119ed58c19b05cd7506609721}} 
+\index{Player@{Player}!deduct\+Chips@{deduct\+Chips}}
+\index{deduct\+Chips@{deduct\+Chips}!Player@{Player}}
+\subsubsection{\texorpdfstring{deduct\+Chips()}{deductChips()}}
+{\footnotesize\ttfamily void Player\+::deduct\+Chips (\begin{DoxyParamCaption}\item[{int}]{amount }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{class_player_ab5dda1548f77e1c348619465e67ba519}\label{class_player_ab5dda1548f77e1c348619465e67ba519}} 
+\index{Player@{Player}!get\+Chips@{get\+Chips}}
+\index{get\+Chips@{get\+Chips}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Chips()}{getChips()}}
+{\footnotesize\ttfamily int Player\+::get\+Chips (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_a2e79a394287420f81efdc0168bf8a32c}\label{class_player_a2e79a394287420f81efdc0168bf8a32c}} 
+\index{Player@{Player}!get\+Current\+Bet\+Round@{get\+Current\+Bet\+Round}}
+\index{get\+Current\+Bet\+Round@{get\+Current\+Bet\+Round}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Current\+Bet\+Round()}{getCurrentBetRound()}}
+{\footnotesize\ttfamily int Player\+::get\+Current\+Bet\+Round (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_a73e4ff2d70e62ca7e3be1d9b4ad9de85}\label{class_player_a73e4ff2d70e62ca7e3be1d9b4ad9de85}} 
+\index{Player@{Player}!get\+Name@{get\+Name}}
+\index{get\+Name@{get\+Name}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Name()}{getName()}}
+{\footnotesize\ttfamily std\+::string Player\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_ad8c11f93daa076d7ee15c3a6579fc8ea}\label{class_player_ad8c11f93daa076d7ee15c3a6579fc8ea}} 
+\index{Player@{Player}!get\+Player\+Type@{get\+Player\+Type}}
+\index{get\+Player\+Type@{get\+Player\+Type}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Player\+Type()}{getPlayerType()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{_player_type_8h_abe590f3c9109f404f003d5d7e4f0fccf}{Player\+Type}} Player\+::get\+Player\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_af20e63bd7529bbd079010db8f8c88644}\label{class_player_af20e63bd7529bbd079010db8f8c88644}} 
+\index{Player@{Player}!get\+Private\+Cards@{get\+Private\+Cards}}
+\index{get\+Private\+Cards@{get\+Private\+Cards}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Private\+Cards()}{getPrivateCards()}}
+{\footnotesize\ttfamily const std\+::optional$<$std\+::array$<$\mbox{\hyperlink{class_card}{Card}}, 2$>$ $>$\& Player\+::get\+Private\+Cards (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_a4af7afe8c59f20faebe6d2c8a137c6a5}\label{class_player_a4af7afe8c59f20faebe6d2c8a137c6a5}} 
+\index{Player@{Player}!get\+Status@{get\+Status}}
+\index{get\+Status@{get\+Status}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Status()}{getStatus()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{_player_status_8h_af53b6d0617046f6acfe6f2bf96e5d71c}{Player\+Status}} Player\+::get\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_a6b14b63fcdb06c15d82852652897eace}\label{class_player_a6b14b63fcdb06c15d82852652897eace}} 
+\index{Player@{Player}!get\+Total\+Contribution\+Hand@{get\+Total\+Contribution\+Hand}}
+\index{get\+Total\+Contribution\+Hand@{get\+Total\+Contribution\+Hand}!Player@{Player}}
+\subsubsection{\texorpdfstring{get\+Total\+Contribution\+Hand()}{getTotalContributionHand()}}
+{\footnotesize\ttfamily int Player\+::get\+Total\+Contribution\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+\mbox{\Hypertarget{class_player_ad4b6253a0c59bf4020d400af5f443eae}\label{class_player_ad4b6253a0c59bf4020d400af5f443eae}} 
+\index{Player@{Player}!set\+Private\+Cards@{set\+Private\+Cards}}
+\index{set\+Private\+Cards@{set\+Private\+Cards}!Player@{Player}}
+\subsubsection{\texorpdfstring{set\+Private\+Cards()}{setPrivateCards()}}
+{\footnotesize\ttfamily void Player\+::set\+Private\+Cards (\begin{DoxyParamCaption}\item[{const std\+::array$<$ \mbox{\hyperlink{class_card}{Card}}, 2 $>$ \&}]{cards }\end{DoxyParamCaption})}
+
+
+
+\subsection{Friends And Related Function Documentation}
+\mbox{\Hypertarget{class_player_a18160741541c98e63652d2f860fdea3a}\label{class_player_a18160741541c98e63652d2f860fdea3a}} 
+\index{Player@{Player}!Poker\+Table@{Poker\+Table}}
+\index{Poker\+Table@{Poker\+Table}!Player@{Player}}
+\subsubsection{\texorpdfstring{Poker\+Table}{PokerTable}}
+{\footnotesize\ttfamily friend class \mbox{\hyperlink{class_poker_table}{Poker\+Table}}\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Models/\mbox{\hyperlink{_player_8h}{Player.\+h}}\end{DoxyCompactItemize}

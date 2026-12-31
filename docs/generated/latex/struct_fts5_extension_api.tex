@@ -1,0 +1,209 @@
+\hypertarget{struct_fts5_extension_api}{}\section{Fts5\+Extension\+Api Struct Reference}
+\label{struct_fts5_extension_api}\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+
+
+{\ttfamily \#include $<$sqlite3.\+h$>$}
+
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{struct_fts5_extension_api_af9c8f09c2e6f1373e6bce57ec9861682}{i\+Version}}
+\item 
+void $\ast$($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a8e651288d8e0cf25f20f2b838f47ac34}{x\+User\+Data}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a427409c50da4e179c8f2d36b22a4ba21}{x\+Column\+Count}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ae1eb7ad1d3c131a09376134ecc099568}{x\+Row\+Count}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}} $\ast$pn\+Row)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a096e79406ae03df9796a2082d0ac8269}{x\+Column\+Total\+Size}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, \mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}} $\ast$pn\+Token)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a670af0d7715f69834376f8df187dcf30}{x\+Tokenize}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, const char $\ast$p\+Text, int n\+Text, void $\ast$p\+Ctx, int($\ast$x\+Token)(void $\ast$, int, const char $\ast$, int, int, int))
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a3ba0207080a9ca498625eefcc120bf1e}{x\+Phrase\+Count}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_aeda6faa66f47f9116c9ceba882aaedd2}{x\+Phrase\+Size}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_af57aff7a8aa8402bb37a77892c4daf45}{x\+Inst\+Count}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int $\ast$pn\+Inst)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a85e17f20db782b20b503f1d803a47a9e}{x\+Inst}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Idx, int $\ast$pi\+Phrase, int $\ast$pi\+Col, int $\ast$pi\+Off)
+\item 
+\mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}}($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_acc4336c9f7bf39defa1acbdbf5df0020}{x\+Rowid}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a03c7fcd31a751fc34d25e5288045f91d}{x\+Column\+Text}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, const char $\ast$$\ast$pz, int $\ast$pn)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_aefe6eb4685546e58f056a61da39a2bcb}{x\+Column\+Size}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, int $\ast$pn\+Token)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a8f6dcf0a1d246b235f98f5bbb214e28d}{x\+Query\+Phrase}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, void $\ast$p\+User\+Data, int($\ast$)(const \mbox{\hyperlink{struct_fts5_extension_api}{Fts5\+Extension\+Api}} $\ast$, \mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, void $\ast$))
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a0f59a6c383a478ed95efdb7e4a95de80}{x\+Set\+Auxdata}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, void $\ast$p\+Aux, void($\ast$x\+Delete)(void $\ast$))
+\item 
+void $\ast$($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a63ba9aaf30fe9fe5fbcd1541ff38abff}{x\+Get\+Auxdata}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int b\+Clear)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ae2584a3afa2a70504847600e609d43ad}{x\+Phrase\+First}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$, int $\ast$)
+\item 
+void($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ac46faf7ccccf6a02454069b296dc1877}{x\+Phrase\+Next}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$pi\+Col, int $\ast$pi\+Off)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ac57daf9650e3f0c25432bbe348bc124f}{x\+Phrase\+First\+Column}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$)
+\item 
+void($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ae699a91c958cbac92a2ae8000670ef89}{x\+Phrase\+Next\+Column}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$pi\+Col)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_adf28efb571da70283c7e67bb25a7a114}{x\+Query\+Token}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, int i\+Token, const char $\ast$$\ast$pp\+Token, int $\ast$pn\+Token)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ac80602ff51dfd490573bfd893b74c4ac}{x\+Inst\+Token}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Idx, int i\+Token, const char $\ast$$\ast$, int $\ast$)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_ac054a1f4c5e52934564499b6948ce254}{x\+Column\+Locale}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, const char $\ast$$\ast$pz, int $\ast$pn)
+\item 
+int($\ast$ \mbox{\hyperlink{struct_fts5_extension_api_a1f9830603f2c43e2729fec8a8cd5772f}{x\+Tokenize\+\_\+v2}} )(\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, const char $\ast$p\+Text, int n\+Text, const char $\ast$p\+Locale, int n\+Locale, void $\ast$p\+Ctx, int($\ast$x\+Token)(void $\ast$, int, const char $\ast$, int, int, int))
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{struct_fts5_extension_api_af9c8f09c2e6f1373e6bce57ec9861682}\label{struct_fts5_extension_api_af9c8f09c2e6f1373e6bce57ec9861682}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!i\+Version@{i\+Version}}
+\index{i\+Version@{i\+Version}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{i\+Version}{iVersion}}
+{\footnotesize\ttfamily int Fts5\+Extension\+Api\+::i\+Version}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a427409c50da4e179c8f2d36b22a4ba21}\label{struct_fts5_extension_api_a427409c50da4e179c8f2d36b22a4ba21}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Column\+Count@{x\+Column\+Count}}
+\index{x\+Column\+Count@{x\+Column\+Count}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Column\+Count}{xColumnCount}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Column\+Count) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ac054a1f4c5e52934564499b6948ce254}\label{struct_fts5_extension_api_ac054a1f4c5e52934564499b6948ce254}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Column\+Locale@{x\+Column\+Locale}}
+\index{x\+Column\+Locale@{x\+Column\+Locale}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Column\+Locale}{xColumnLocale}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Column\+Locale) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, const char $\ast$$\ast$pz, int $\ast$pn)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_aefe6eb4685546e58f056a61da39a2bcb}\label{struct_fts5_extension_api_aefe6eb4685546e58f056a61da39a2bcb}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Column\+Size@{x\+Column\+Size}}
+\index{x\+Column\+Size@{x\+Column\+Size}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Column\+Size}{xColumnSize}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Column\+Size) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, int $\ast$pn\+Token)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a03c7fcd31a751fc34d25e5288045f91d}\label{struct_fts5_extension_api_a03c7fcd31a751fc34d25e5288045f91d}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Column\+Text@{x\+Column\+Text}}
+\index{x\+Column\+Text@{x\+Column\+Text}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Column\+Text}{xColumnText}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Column\+Text) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, const char $\ast$$\ast$pz, int $\ast$pn)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a096e79406ae03df9796a2082d0ac8269}\label{struct_fts5_extension_api_a096e79406ae03df9796a2082d0ac8269}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Column\+Total\+Size@{x\+Column\+Total\+Size}}
+\index{x\+Column\+Total\+Size@{x\+Column\+Total\+Size}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Column\+Total\+Size}{xColumnTotalSize}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Column\+Total\+Size) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Col, \mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}} $\ast$pn\+Token)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a63ba9aaf30fe9fe5fbcd1541ff38abff}\label{struct_fts5_extension_api_a63ba9aaf30fe9fe5fbcd1541ff38abff}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Get\+Auxdata@{x\+Get\+Auxdata}}
+\index{x\+Get\+Auxdata@{x\+Get\+Auxdata}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Get\+Auxdata}{xGetAuxdata}}
+{\footnotesize\ttfamily void$\ast$($\ast$ Fts5\+Extension\+Api\+::x\+Get\+Auxdata) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int b\+Clear)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a85e17f20db782b20b503f1d803a47a9e}\label{struct_fts5_extension_api_a85e17f20db782b20b503f1d803a47a9e}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Inst@{x\+Inst}}
+\index{x\+Inst@{x\+Inst}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Inst}{xInst}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Inst) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Idx, int $\ast$pi\+Phrase, int $\ast$pi\+Col, int $\ast$pi\+Off)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_af57aff7a8aa8402bb37a77892c4daf45}\label{struct_fts5_extension_api_af57aff7a8aa8402bb37a77892c4daf45}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Inst\+Count@{x\+Inst\+Count}}
+\index{x\+Inst\+Count@{x\+Inst\+Count}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Inst\+Count}{xInstCount}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Inst\+Count) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int $\ast$pn\+Inst)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ac80602ff51dfd490573bfd893b74c4ac}\label{struct_fts5_extension_api_ac80602ff51dfd490573bfd893b74c4ac}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Inst\+Token@{x\+Inst\+Token}}
+\index{x\+Inst\+Token@{x\+Inst\+Token}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Inst\+Token}{xInstToken}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Inst\+Token) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Idx, int i\+Token, const char $\ast$$\ast$, int $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a3ba0207080a9ca498625eefcc120bf1e}\label{struct_fts5_extension_api_a3ba0207080a9ca498625eefcc120bf1e}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+Count@{x\+Phrase\+Count}}
+\index{x\+Phrase\+Count@{x\+Phrase\+Count}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+Count}{xPhraseCount}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+Count) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ae2584a3afa2a70504847600e609d43ad}\label{struct_fts5_extension_api_ae2584a3afa2a70504847600e609d43ad}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+First@{x\+Phrase\+First}}
+\index{x\+Phrase\+First@{x\+Phrase\+First}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+First}{xPhraseFirst}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+First) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$, int $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ac57daf9650e3f0c25432bbe348bc124f}\label{struct_fts5_extension_api_ac57daf9650e3f0c25432bbe348bc124f}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+First\+Column@{x\+Phrase\+First\+Column}}
+\index{x\+Phrase\+First\+Column@{x\+Phrase\+First\+Column}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+First\+Column}{xPhraseFirstColumn}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+First\+Column) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ac46faf7ccccf6a02454069b296dc1877}\label{struct_fts5_extension_api_ac46faf7ccccf6a02454069b296dc1877}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+Next@{x\+Phrase\+Next}}
+\index{x\+Phrase\+Next@{x\+Phrase\+Next}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+Next}{xPhraseNext}}
+{\footnotesize\ttfamily void($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+Next) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$pi\+Col, int $\ast$pi\+Off)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ae699a91c958cbac92a2ae8000670ef89}\label{struct_fts5_extension_api_ae699a91c958cbac92a2ae8000670ef89}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+Next\+Column@{x\+Phrase\+Next\+Column}}
+\index{x\+Phrase\+Next\+Column@{x\+Phrase\+Next\+Column}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+Next\+Column}{xPhraseNextColumn}}
+{\footnotesize\ttfamily void($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+Next\+Column) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{struct_fts5_phrase_iter}{Fts5\+Phrase\+Iter}} $\ast$, int $\ast$pi\+Col)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_aeda6faa66f47f9116c9ceba882aaedd2}\label{struct_fts5_extension_api_aeda6faa66f47f9116c9ceba882aaedd2}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Phrase\+Size@{x\+Phrase\+Size}}
+\index{x\+Phrase\+Size@{x\+Phrase\+Size}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Phrase\+Size}{xPhraseSize}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Phrase\+Size) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a8f6dcf0a1d246b235f98f5bbb214e28d}\label{struct_fts5_extension_api_a8f6dcf0a1d246b235f98f5bbb214e28d}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Query\+Phrase@{x\+Query\+Phrase}}
+\index{x\+Query\+Phrase@{x\+Query\+Phrase}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Query\+Phrase}{xQueryPhrase}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Query\+Phrase) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, void $\ast$p\+User\+Data, int($\ast$)(const \mbox{\hyperlink{struct_fts5_extension_api}{Fts5\+Extension\+Api}} $\ast$, \mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, void $\ast$))}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_adf28efb571da70283c7e67bb25a7a114}\label{struct_fts5_extension_api_adf28efb571da70283c7e67bb25a7a114}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Query\+Token@{x\+Query\+Token}}
+\index{x\+Query\+Token@{x\+Query\+Token}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Query\+Token}{xQueryToken}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Query\+Token) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, int i\+Phrase, int i\+Token, const char $\ast$$\ast$pp\+Token, int $\ast$pn\+Token)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_ae1eb7ad1d3c131a09376134ecc099568}\label{struct_fts5_extension_api_ae1eb7ad1d3c131a09376134ecc099568}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Row\+Count@{x\+Row\+Count}}
+\index{x\+Row\+Count@{x\+Row\+Count}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Row\+Count}{xRowCount}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Row\+Count) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, \mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}} $\ast$pn\+Row)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_acc4336c9f7bf39defa1acbdbf5df0020}\label{struct_fts5_extension_api_acc4336c9f7bf39defa1acbdbf5df0020}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Rowid@{x\+Rowid}}
+\index{x\+Rowid@{x\+Rowid}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Rowid}{xRowid}}
+{\footnotesize\ttfamily \mbox{\hyperlink{sqlite3_8h_a0a4d3e6c1ad46f90e746b920ab6ca0d2}{sqlite3\+\_\+int64}}($\ast$ Fts5\+Extension\+Api\+::x\+Rowid) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a0f59a6c383a478ed95efdb7e4a95de80}\label{struct_fts5_extension_api_a0f59a6c383a478ed95efdb7e4a95de80}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Set\+Auxdata@{x\+Set\+Auxdata}}
+\index{x\+Set\+Auxdata@{x\+Set\+Auxdata}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Set\+Auxdata}{xSetAuxdata}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Set\+Auxdata) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, void $\ast$p\+Aux, void($\ast$x\+Delete)(void $\ast$))}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a670af0d7715f69834376f8df187dcf30}\label{struct_fts5_extension_api_a670af0d7715f69834376f8df187dcf30}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Tokenize@{x\+Tokenize}}
+\index{x\+Tokenize@{x\+Tokenize}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Tokenize}{xTokenize}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Tokenize) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, const char $\ast$p\+Text, int n\+Text, void $\ast$p\+Ctx, int($\ast$x\+Token)(void $\ast$, int, const char $\ast$, int, int, int))}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a1f9830603f2c43e2729fec8a8cd5772f}\label{struct_fts5_extension_api_a1f9830603f2c43e2729fec8a8cd5772f}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+Tokenize\+\_\+v2@{x\+Tokenize\+\_\+v2}}
+\index{x\+Tokenize\+\_\+v2@{x\+Tokenize\+\_\+v2}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+Tokenize\+\_\+v2}{xTokenize\_v2}}
+{\footnotesize\ttfamily int($\ast$ Fts5\+Extension\+Api\+::x\+Tokenize\+\_\+v2) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$, const char $\ast$p\+Text, int n\+Text, const char $\ast$p\+Locale, int n\+Locale, void $\ast$p\+Ctx, int($\ast$x\+Token)(void $\ast$, int, const char $\ast$, int, int, int))}
+
+\mbox{\Hypertarget{struct_fts5_extension_api_a8e651288d8e0cf25f20f2b838f47ac34}\label{struct_fts5_extension_api_a8e651288d8e0cf25f20f2b838f47ac34}} 
+\index{Fts5\+Extension\+Api@{Fts5\+Extension\+Api}!x\+User\+Data@{x\+User\+Data}}
+\index{x\+User\+Data@{x\+User\+Data}!Fts5\+Extension\+Api@{Fts5\+Extension\+Api}}
+\subsubsection{\texorpdfstring{x\+User\+Data}{xUserData}}
+{\footnotesize\ttfamily void$\ast$($\ast$ Fts5\+Extension\+Api\+::x\+User\+Data) (\mbox{\hyperlink{sqlite3_8h_a97821b95ebebd43db901977ffd5b26bc}{Fts5\+Context}} $\ast$)}
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\mbox{\hyperlink{sqlite3_8h}{sqlite3.\+h}}\end{DoxyCompactItemize}

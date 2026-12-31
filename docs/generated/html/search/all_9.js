@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['ibotstrategy',['IBotStrategy',['../class_i_bot_strategy.html',1,'']]],
+  ['ibotstrategy_2eh',['IBotStrategy.h',['../_i_bot_strategy_8h.html',1,'']]],
+  ['icolumn',['iColumn',['../structsqlite3__index__info_1_1sqlite3__index__constraint.html#a0f1e207060420058ee2881f2ea368e3a',1,'sqlite3_index_info::sqlite3_index_constraint::iColumn()'],['../structsqlite3__index__info_1_1sqlite3__index__orderby.html#a266396085bfda9acef3f13eaa170cd2f',1,'sqlite3_index_info::sqlite3_index_orderby::iColumn()']]],
+  ['id',['id',['../struct_player_profile.html#adbaee5086f0a05a8b3c0f049bba2c77f',1,'PlayerProfile']]],
+  ['idxflags',['idxFlags',['../structsqlite3__index__info.html#a8acf2a7efbc3e193cf01d2afbd44fdbb',1,'sqlite3_index_info']]],
+  ['idxnum',['idxNum',['../structsqlite3__index__info.html#afcee17707a1c147fbd55c23c807fdae3',1,'sqlite3_index_info']]],
+  ['idxstr',['idxStr',['../structsqlite3__index__info.html#a1a9935e997bd6e3cce048534da7506a7',1,'sqlite3_index_info']]],
+  ['igame',['IGame',['../class_i_game.html',1,'']]],
+  ['igame_2eh',['IGame.h',['../_i_game_8h.html',1,'']]],
+  ['igamelistener',['IGameListener',['../class_i_game_listener.html',1,'']]],
+  ['igamelistener_2eh',['IGameListener.h',['../_i_game_listener_8h.html',1,'']]],
+  ['ilevel',['iLevel',['../structsqlite3__rtree__query__info.html#af91ca2d5f867b3b0aa9c91920a3b5b45',1,'sqlite3_rtree_query_info']]],
+  ['ipokerdb',['IPokerDb',['../class_i_poker_db.html',1,'IPokerDb'],['../class_poker_db.html#abeac57623fd5cb416e6016c66962b6fa',1,'PokerDb::IPokerDb()']]],
+  ['ipokerdb_2eh',['IPokerDb.h',['../_i_poker_db_8h.html',1,'']]],
+  ['irowid',['iRowid',['../structsqlite3__rtree__query__info.html#a9e43489993c8aeace851f86eaa00ec26',1,'sqlite3_rtree_query_info']]],
+  ['isgameover',['isGameOver',['../class_i_game.html#aea6886ae7c57be2fa63a1d7207bcd586',1,'IGame::isGameOver()'],['../class_game.html#a0e30c8706a1bf356ae0ceeff5a4c2564',1,'Game::isGameOver()'],['../class_poker_table.html#a4ea64ee3ea202d3f1eba03d1c1779c35',1,'PokerTable::isGameOver()']]],
+  ['itermoffset',['iTermOffset',['../structsqlite3__index__info_1_1sqlite3__index__constraint.html#a4e8368da66f34b7f07b369984b813d1b',1,'sqlite3_index_info::sqlite3_index_constraint']]],
+  ['iversion',['iVersion',['../structsqlite3__io__methods.html#ad1c72bdfde750a09a797f314a096a965',1,'sqlite3_io_methods::iVersion()'],['../structsqlite3__vfs.html#a694dd264949bd163545fe174510ed019',1,'sqlite3_vfs::iVersion()'],['../structsqlite3__module.html#a42b11d080dc205aea43581b18f925afe',1,'sqlite3_module::iVersion()'],['../structsqlite3__pcache__methods2.html#a03b27be6c7cb8f1d2662c454cbe58483',1,'sqlite3_pcache_methods2::iVersion()'],['../struct_fts5_extension_api.html#af9c8f09c2e6f1373e6bce57ec9861682',1,'Fts5ExtensionApi::iVersion()'],['../structfts5__tokenizer__v2.html#ac41548a0df923110e7acae903a95c68b',1,'fts5_tokenizer_v2::iVersion()'],['../structfts5__api.html#a3c338289abb33e1805da870172956a7c',1,'fts5_api::iVersion()']]]
+];

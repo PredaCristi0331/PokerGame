@@ -1,0 +1,373 @@
+\hypertarget{class_game}{}\section{Game Class Reference}
+\label{class_game}\index{Game@{Game}}
+
+
+{\ttfamily \#include $<$Game.\+h$>$}
+
+Inheritance diagram for Game\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_game}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_game_a1bbc184b004a731d0e78461dc02f9687}{Game}} (const std\+::string \&player\+Name, \mbox{\hyperlink{_bot_difficulty_8h_a663225358d044df6ab1367fef4b63ef8}{Bot\+Difficulty}} difficulty)
+\item 
+void \mbox{\hyperlink{class_game_a7e632cfa0146dab89a2ae41b709a4c52}{add\+Listener}} (\mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}} $\ast$listener) override
+\begin{DoxyCompactList}\small\item\em Înregistrează un listener pentru evenimentele jocului. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a1999ee85ac944a6cf3c6260bc58429d6}{remove\+Listener}} (\mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}} $\ast$listener) override
+\begin{DoxyCompactList}\small\item\em Elimină un listener înregistrat. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a3ec6cbb594c0fc72f44339d36fcd20fd}{start\+Hand}} () override
+\begin{DoxyCompactList}\small\item\em Începe o mână nouă și inițializează starea acesteia. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_aebdf9d531e6c11d687d36cb1f8b04e33}{perform\+Action}} (\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}} action, int amount=0) override
+\begin{DoxyCompactList}\small\item\em Cere jocului să proceseze acțiunea jucătorului curent. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a9415835b211010053fa661f98a9a65b8}{play\+Next\+Bot\+Turn}} () override
+\begin{DoxyCompactList}\small\item\em Procesează o tură a botului, dacă jucătorul curent este bot. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{struct_player_info}{Player\+Info}} $>$ \mbox{\hyperlink{class_game_a0def5233489adb0ed236d0028ea45b3c}{get\+Players}} () const override
+\begin{DoxyCompactList}\small\item\em Obține informațiile publice despre jucători. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_card}{Card}} $>$ \mbox{\hyperlink{class_game_abb8ab938a98d30c91e3d692aa9ea60ca}{get\+Community\+Cards}} () const override
+\begin{DoxyCompactList}\small\item\em Obține cărțile comune afișate pe masă. \end{DoxyCompactList}\item 
+std\+::optional$<$ std\+::array$<$ \mbox{\hyperlink{class_card}{Card}}, 2 $>$ $>$ \mbox{\hyperlink{class_game_ad46342de171a98acb3907ac7a017c49a}{get\+Human\+Player\+Cards}} () const override
+\begin{DoxyCompactList}\small\item\em Obține cărțile private ale jucătorului uman. \end{DoxyCompactList}\item 
+const std\+::optional$<$ \mbox{\hyperlink{struct_showdown_result}{Showdown\+Result}} $>$ \& \mbox{\hyperlink{class_game_a235630a40a663f26668b3df503ff2963}{get\+Showdown\+Result}} () const override
+\begin{DoxyCompactList}\small\item\em Obține rezultatul showdown-\/ului, dacă acesta a avut loc. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_aeeab4e5089e971df6b82cfe24b2c5427}{get\+Human\+Player\+Current\+Bet\+Round}} () const override
+\begin{DoxyCompactList}\small\item\em Obține suma pariată de jucătorul uman în runda curentă. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_ae515576e9efd3494c1b93d9fd8f8e547}{get\+Minimum\+Raise\+Amount}} () const override
+\begin{DoxyCompactList}\small\item\em Obține suma minimă necesară pentru un raise valid. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} \mbox{\hyperlink{class_game_a068238f79bfc25fe626179f9adf6b113}{get\+Current\+Stage}} () const override
+\begin{DoxyCompactList}\small\item\em Obține etapa curentă a mâinii. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a78641f5bf730cad65f451075955c34cd}{get\+Pot}} () const override
+\begin{DoxyCompactList}\small\item\em Obține suma aflată momentan în pot. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a21e911516c1022002225c3f5f761408e}{get\+Current\+Player\+Index}} () const override
+\begin{DoxyCompactList}\small\item\em Obține indexul jucătorului care trebuie să acționeze. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a030754bad92ade984b381117cb3305de}{get\+Current\+Bet}} () const override
+\begin{DoxyCompactList}\small\item\em Obține valoarea curentă a pariului pentru runda de betting. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a1dd0f5902b1de872f2d16c7c9a4a363f}{get\+Dealer\+Index}} () const override
+\begin{DoxyCompactList}\small\item\em Obține indexul dealerului. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a10927bd494c801df7efbc498bea817c7}{get\+Small\+Blind\+Player\+Index}} () const override
+\begin{DoxyCompactList}\small\item\em Obține indexul jucătorului care a plătit small blind-\/ul. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_game_a2f4e4aacbfc2ba01793d7cbff664e2bc}{get\+Big\+Blind\+Player\+Index}} () const override
+\begin{DoxyCompactList}\small\item\em Obține indexul jucătorului care a plătit big blind-\/ul. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_game_a0e30c8706a1bf356ae0ceeff5a4c2564}{is\+Game\+Over}} () const override
+\begin{DoxyCompactList}\small\item\em Verifică dacă partida nu mai poate continua. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_game_a1bbc184b004a731d0e78461dc02f9687}\label{class_game_a1bbc184b004a731d0e78461dc02f9687}} 
+\index{Game@{Game}!Game@{Game}}
+\index{Game@{Game}!Game@{Game}}
+\subsubsection{\texorpdfstring{Game()}{Game()}}
+{\footnotesize\ttfamily Game\+::\+Game (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{player\+Name,  }\item[{\mbox{\hyperlink{_bot_difficulty_8h_a663225358d044df6ab1367fef4b63ef8}{Bot\+Difficulty}}}]{difficulty }\end{DoxyParamCaption})}
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_game_a7e632cfa0146dab89a2ae41b709a4c52}\label{class_game_a7e632cfa0146dab89a2ae41b709a4c52}} 
+\index{Game@{Game}!add\+Listener@{add\+Listener}}
+\index{add\+Listener@{add\+Listener}!Game@{Game}}
+\subsubsection{\texorpdfstring{add\+Listener()}{addListener()}}
+{\footnotesize\ttfamily void Game\+::add\+Listener (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}} $\ast$}]{listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Înregistrează un listener pentru evenimentele jocului. 
+
+Un listener înregistrat primește notificări până când este eliminat. În implementarea actuală, pointerii nuli și înregistrările duplicate sunt ignorați.
+
+
+\begin{DoxyParams}{Parameters}
+{\em listener} & Listener-\/ul care trebuie înregistrat. \\
+\hline
+\end{DoxyParams}
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{class_game_a1999ee85ac944a6cf3c6260bc58429d6}{remove\+Listener()}} 
+\end{DoxySeeAlso}
+
+
+Implements \mbox{\hyperlink{class_i_game_a5814d68e09047277b0192d70d7f2393b}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a2f4e4aacbfc2ba01793d7cbff664e2bc}\label{class_game_a2f4e4aacbfc2ba01793d7cbff664e2bc}} 
+\index{Game@{Game}!get\+Big\+Blind\+Player\+Index@{get\+Big\+Blind\+Player\+Index}}
+\index{get\+Big\+Blind\+Player\+Index@{get\+Big\+Blind\+Player\+Index}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Big\+Blind\+Player\+Index()}{getBigBlindPlayerIndex()}}
+{\footnotesize\ttfamily int Game\+::get\+Big\+Blind\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține indexul jucătorului care a plătit big blind-\/ul. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_ab596eda9c1f5f65d970a7c6c709347e6}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_abb8ab938a98d30c91e3d692aa9ea60ca}\label{class_game_abb8ab938a98d30c91e3d692aa9ea60ca}} 
+\index{Game@{Game}!get\+Community\+Cards@{get\+Community\+Cards}}
+\index{get\+Community\+Cards@{get\+Community\+Cards}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Community\+Cards()}{getCommunityCards()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{class_card}{Card}}$>$ Game\+::get\+Community\+Cards (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține cărțile comune afișate pe masă. 
+
+\begin{DoxyReturn}{Returns}
+Cărțile comune distribuite până în acel moment. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_i_game_adb595c32d098d88c467c5d99f6a01b23}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a030754bad92ade984b381117cb3305de}\label{class_game_a030754bad92ade984b381117cb3305de}} 
+\index{Game@{Game}!get\+Current\+Bet@{get\+Current\+Bet}}
+\index{get\+Current\+Bet@{get\+Current\+Bet}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Current\+Bet()}{getCurrentBet()}}
+{\footnotesize\ttfamily int Game\+::get\+Current\+Bet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține valoarea curentă a pariului pentru runda de betting. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a84463f95ee20f8fa615941fd844836d1}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a21e911516c1022002225c3f5f761408e}\label{class_game_a21e911516c1022002225c3f5f761408e}} 
+\index{Game@{Game}!get\+Current\+Player\+Index@{get\+Current\+Player\+Index}}
+\index{get\+Current\+Player\+Index@{get\+Current\+Player\+Index}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Current\+Player\+Index()}{getCurrentPlayerIndex()}}
+{\footnotesize\ttfamily int Game\+::get\+Current\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține indexul jucătorului care trebuie să acționeze. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a7c1bfd2e51498000affdf29e7f400073}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a068238f79bfc25fe626179f9adf6b113}\label{class_game_a068238f79bfc25fe626179f9adf6b113}} 
+\index{Game@{Game}!get\+Current\+Stage@{get\+Current\+Stage}}
+\index{get\+Current\+Stage@{get\+Current\+Stage}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Current\+Stage()}{getCurrentStage()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{_game_stage_8h_a53e1f8507b49fd92f54d236a5db57ad3}{Game\+Stage}} Game\+::get\+Current\+Stage (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține etapa curentă a mâinii. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a39688522b1bac52b4e5f1016b93db101}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a1dd0f5902b1de872f2d16c7c9a4a363f}\label{class_game_a1dd0f5902b1de872f2d16c7c9a4a363f}} 
+\index{Game@{Game}!get\+Dealer\+Index@{get\+Dealer\+Index}}
+\index{get\+Dealer\+Index@{get\+Dealer\+Index}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Dealer\+Index()}{getDealerIndex()}}
+{\footnotesize\ttfamily int Game\+::get\+Dealer\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține indexul dealerului. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_ad4a1a90ec1ed0a936c35d1317d94dffd}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_ad46342de171a98acb3907ac7a017c49a}\label{class_game_ad46342de171a98acb3907ac7a017c49a}} 
+\index{Game@{Game}!get\+Human\+Player\+Cards@{get\+Human\+Player\+Cards}}
+\index{get\+Human\+Player\+Cards@{get\+Human\+Player\+Cards}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Human\+Player\+Cards()}{getHumanPlayerCards()}}
+{\footnotesize\ttfamily std\+::optional$<$std\+::array$<$\mbox{\hyperlink{class_card}{Card}}, 2$>$ $>$ Game\+::get\+Human\+Player\+Cards (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține cărțile private ale jucătorului uman. 
+
+\begin{DoxyReturn}{Returns}
+Cărțile private sau std\+::nullopt dacă nu sunt disponibile. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_i_game_a3377fc3937571bad24d322d64a499cd7}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_aeeab4e5089e971df6b82cfe24b2c5427}\label{class_game_aeeab4e5089e971df6b82cfe24b2c5427}} 
+\index{Game@{Game}!get\+Human\+Player\+Current\+Bet\+Round@{get\+Human\+Player\+Current\+Bet\+Round}}
+\index{get\+Human\+Player\+Current\+Bet\+Round@{get\+Human\+Player\+Current\+Bet\+Round}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Human\+Player\+Current\+Bet\+Round()}{getHumanPlayerCurrentBetRound()}}
+{\footnotesize\ttfamily int Game\+::get\+Human\+Player\+Current\+Bet\+Round (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține suma pariată de jucătorul uman în runda curentă. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_af491806b8c2dea9f36c19f72246fcbea}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_ae515576e9efd3494c1b93d9fd8f8e547}\label{class_game_ae515576e9efd3494c1b93d9fd8f8e547}} 
+\index{Game@{Game}!get\+Minimum\+Raise\+Amount@{get\+Minimum\+Raise\+Amount}}
+\index{get\+Minimum\+Raise\+Amount@{get\+Minimum\+Raise\+Amount}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Minimum\+Raise\+Amount()}{getMinimumRaiseAmount()}}
+{\footnotesize\ttfamily int Game\+::get\+Minimum\+Raise\+Amount (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține suma minimă necesară pentru un raise valid. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a1f05b1da0255ce4b724140070abd98dc}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a0def5233489adb0ed236d0028ea45b3c}\label{class_game_a0def5233489adb0ed236d0028ea45b3c}} 
+\index{Game@{Game}!get\+Players@{get\+Players}}
+\index{get\+Players@{get\+Players}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Players()}{getPlayers()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{struct_player_info}{Player\+Info}}$>$ Game\+::get\+Players (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține informațiile publice despre jucători. 
+
+\begin{DoxyReturn}{Returns}
+Lista jucătorilor, inclusiv numele, fisele, starea și tipul lor. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_i_game_ab5861d75fa71c06984b427e4d25b98fd}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a78641f5bf730cad65f451075955c34cd}\label{class_game_a78641f5bf730cad65f451075955c34cd}} 
+\index{Game@{Game}!get\+Pot@{get\+Pot}}
+\index{get\+Pot@{get\+Pot}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Pot()}{getPot()}}
+{\footnotesize\ttfamily int Game\+::get\+Pot (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține suma aflată momentan în pot. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_af5af9c5c3979751dd7243cd348356c1a}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a235630a40a663f26668b3df503ff2963}\label{class_game_a235630a40a663f26668b3df503ff2963}} 
+\index{Game@{Game}!get\+Showdown\+Result@{get\+Showdown\+Result}}
+\index{get\+Showdown\+Result@{get\+Showdown\+Result}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Showdown\+Result()}{getShowdownResult()}}
+{\footnotesize\ttfamily const std\+::optional$<$\mbox{\hyperlink{struct_showdown_result}{Showdown\+Result}}$>$\& Game\+::get\+Showdown\+Result (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține rezultatul showdown-\/ului, dacă acesta a avut loc. 
+
+\begin{DoxyReturn}{Returns}
+Referință la rezultat sau la un std\+::optional gol. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_i_game_a3ce0910388d805cb3d23df0cec542676}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a10927bd494c801df7efbc498bea817c7}\label{class_game_a10927bd494c801df7efbc498bea817c7}} 
+\index{Game@{Game}!get\+Small\+Blind\+Player\+Index@{get\+Small\+Blind\+Player\+Index}}
+\index{get\+Small\+Blind\+Player\+Index@{get\+Small\+Blind\+Player\+Index}!Game@{Game}}
+\subsubsection{\texorpdfstring{get\+Small\+Blind\+Player\+Index()}{getSmallBlindPlayerIndex()}}
+{\footnotesize\ttfamily int Game\+::get\+Small\+Blind\+Player\+Index (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Obține indexul jucătorului care a plătit small blind-\/ul. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a89df1efe9cd1afea565cbd2ee44c6683}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a0e30c8706a1bf356ae0ceeff5a4c2564}\label{class_game_a0e30c8706a1bf356ae0ceeff5a4c2564}} 
+\index{Game@{Game}!is\+Game\+Over@{is\+Game\+Over}}
+\index{is\+Game\+Over@{is\+Game\+Over}!Game@{Game}}
+\subsubsection{\texorpdfstring{is\+Game\+Over()}{isGameOver()}}
+{\footnotesize\ttfamily bool Game\+::is\+Game\+Over (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Verifică dacă partida nu mai poate continua. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_aea6886ae7c57be2fa63a1d7207bcd586}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_aebdf9d531e6c11d687d36cb1f8b04e33}\label{class_game_aebdf9d531e6c11d687d36cb1f8b04e33}} 
+\index{Game@{Game}!perform\+Action@{perform\+Action}}
+\index{perform\+Action@{perform\+Action}!Game@{Game}}
+\subsubsection{\texorpdfstring{perform\+Action()}{performAction()}}
+{\footnotesize\ttfamily void Game\+::perform\+Action (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{_player_action_8h_aea132397c26cad8f8637a9422260deca}{Player\+Action}}}]{action,  }\item[{int}]{amount = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Cere jocului să proceseze acțiunea jucătorului curent. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em action} & Acțiunea solicitată. \\
+\hline
+{\em amount} & Suma asociată acțiunii, dacă este necesară.\\
+\hline
+\end{DoxyParams}
+Pentru Bet și Raise, suma trebuie interpretată conform regulilor validate de logica jocului. Acțiunile nevalide nu trebuie considerate executate. 
+
+Implements \mbox{\hyperlink{class_i_game_a7b746e4b011cb3a759d03cd14b570622}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a9415835b211010053fa661f98a9a65b8}\label{class_game_a9415835b211010053fa661f98a9a65b8}} 
+\index{Game@{Game}!play\+Next\+Bot\+Turn@{play\+Next\+Bot\+Turn}}
+\index{play\+Next\+Bot\+Turn@{play\+Next\+Bot\+Turn}!Game@{Game}}
+\subsubsection{\texorpdfstring{play\+Next\+Bot\+Turn()}{playNextBotTurn()}}
+{\footnotesize\ttfamily void Game\+::play\+Next\+Bot\+Turn (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Procesează o tură a botului, dacă jucătorul curent este bot. 
+
+Botul alege acțiunea prin strategia configurată pentru joc. 
+
+Implements \mbox{\hyperlink{class_i_game_afa69d8483fbb8d4121f60b62b7c5fbd4}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a1999ee85ac944a6cf3c6260bc58429d6}\label{class_game_a1999ee85ac944a6cf3c6260bc58429d6}} 
+\index{Game@{Game}!remove\+Listener@{remove\+Listener}}
+\index{remove\+Listener@{remove\+Listener}!Game@{Game}}
+\subsubsection{\texorpdfstring{remove\+Listener()}{removeListener()}}
+{\footnotesize\ttfamily void Game\+::remove\+Listener (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_i_game_listener}{I\+Game\+Listener}} $\ast$}]{listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Elimină un listener înregistrat. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em listener} & Listener-\/ul care nu trebuie să mai primească evenimente. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_i_game_a1145377fbc32e5f149b88f35e8213c5c}{I\+Game}}.
+
+\mbox{\Hypertarget{class_game_a3ec6cbb594c0fc72f44339d36fcd20fd}\label{class_game_a3ec6cbb594c0fc72f44339d36fcd20fd}} 
+\index{Game@{Game}!start\+Hand@{start\+Hand}}
+\index{start\+Hand@{start\+Hand}!Game@{Game}}
+\subsubsection{\texorpdfstring{start\+Hand()}{startHand()}}
+{\footnotesize\ttfamily void Game\+::start\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Începe o mână nouă și inițializează starea acesteia. 
+
+
+
+Implements \mbox{\hyperlink{class_i_game_a51c41d7f9b963f537569aadd9c32de0d}{I\+Game}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Poker\+Logic/\+Game/\mbox{\hyperlink{_game_8h}{Game.\+h}}\end{DoxyCompactItemize}
